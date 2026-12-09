@@ -2147,6 +2147,48 @@
     "specific_gauge_data": []
   },
   {
+    "unit_id": 1014005,
+    "game_unit_id": 1014005,
+    "unit_illust_id": 1014005,
+    "is_awake_unit": 0,
+    "character_name": "トワ先生",
+    "character_name_kana": "トワセンセイ",
+    "unit_name": "聖夜に永遠の愛を",
+    "rarity": 3,
+    "attr_type": {
+      "id": "3",
+      "label": "雷",
+      "icon": "attribute_03.png"
+    },
+    "role": {
+      "id": "4",
+      "label": "サポート",
+      "icon": "type_4.png"
+    },
+    "camps": [
+      {
+        "id": 1,
+        "label": "人間",
+        "icon": "race_1.png"
+      }
+    ],
+    "affiliations": [
+      {
+        "id": 2,
+        "label": "新星学園",
+        "icon": "affiliation_01.png"
+      }
+    ],
+    "sp_equip_types": [
+      {
+        "id": "1",
+        "label": "魔法",
+        "icon": "icon_equipment_01_01.png"
+      }
+    ],
+    "specific_gauge_data": []
+  },
+  {
     "unit_id": 1015001,
     "game_unit_id": 1015001,
     "unit_illust_id": 1015001,
@@ -5968,6 +6010,54 @@
     "specific_gauge_data": null
   },
   {
+    "unit_id": 1048004,
+    "game_unit_id": 1048004,
+    "unit_illust_id": 1048004,
+    "is_awake_unit": 0,
+    "character_name": "マハムート",
+    "character_name_kana": "マハムート",
+    "unit_name": "降誕の聖夜竜",
+    "rarity": 3,
+    "attr_type": {
+      "id": "3",
+      "label": "雷",
+      "icon": "attribute_03.png"
+    },
+    "role": {
+      "id": "1",
+      "label": "アタック",
+      "icon": "type_1.png"
+    },
+    "camps": [
+      {
+        "id": 3,
+        "label": "魔族",
+        "icon": "race_3.png"
+      }
+    ],
+    "affiliations": [
+      {
+        "id": 2,
+        "label": "新星学園",
+        "icon": "affiliation_01.png"
+      }
+    ],
+    "sp_equip_types": [
+      {
+        "id": "3",
+        "label": "打撃",
+        "icon": "icon_equipment_01_03.png"
+      }
+    ],
+    "specific_gauge_data": {
+      "specific_name": "聖夜竜状態",
+      "specific_detail": "◆通常状態\n通常状態中、自身をユニゾンに含んだ状態でユニゾンアタックをすると聖夜竜ゲージが「1」溜まる。\n聖夜竜ゲージが「3」溜まると「聖夜竜状態」に移行する。\n\n◆聖夜竜状態\n聖夜竜状態に移行直後、自身の通常攻撃・EXスキルによるラッシュ増加数が倍になる（10CT） ※この効果は重複しない\n\n聖夜竜状態中、「EXスキル2」が「EXスキル2+」に変化する。\nEXスキル2+を使用すると聖夜竜状態が解除され、「通常状態」に戻る。",
+      "icon_id": 65,
+      "is_unlock": 1,
+      "is_strengthen": 0
+    }
+  },
+  {
     "unit_id": 1049001,
     "game_unit_id": 1049001,
     "unit_illust_id": 1049001,
@@ -9507,6 +9597,48 @@
         "id": "2",
         "label": "斬撃",
         "icon": "icon_equipment_01_02.png"
+      }
+    ],
+    "specific_gauge_data": []
+  },
+  {
+    "unit_id": 1090003,
+    "game_unit_id": 1090003,
+    "unit_illust_id": 1090003,
+    "is_awake_unit": 0,
+    "character_name": "メイプル",
+    "character_name_kana": "メイフル",
+    "unit_name": "冬界統覇の妹魔王",
+    "rarity": 2,
+    "attr_type": {
+      "id": "3",
+      "label": "雷",
+      "icon": "attribute_03.png"
+    },
+    "role": {
+      "id": "2",
+      "label": "スピード",
+      "icon": "type_2.png"
+    },
+    "camps": [
+      {
+        "id": 3,
+        "label": "魔族",
+        "icon": "race_3.png"
+      }
+    ],
+    "affiliations": [
+      {
+        "id": 2,
+        "label": "新星学園",
+        "icon": "affiliation_01.png"
+      }
+    ],
+    "sp_equip_types": [
+      {
+        "id": "3",
+        "label": "打撃",
+        "icon": "icon_equipment_01_03.png"
       }
     ],
     "specific_gauge_data": []

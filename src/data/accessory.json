@@ -56563,5 +56563,593 @@
         ]
       }
     ]
+  },
+  {
+    "source": "EquipDetail",
+    "accessory_name": "マハムートのクリスマスミニハット",
+    "equip_id": 3300299,
+    "illust_id": "equip_3300299",
+    "rarity": 3,
+    "unit_id": 1048004,
+    "game_unit_id": 1048004,
+    "unit_illust_id": 1048004,
+    "character_id": 48,
+    "character_name": "マハムート",
+    "unit_name": "降誕の聖夜竜",
+    "exclusive_unit_name": "[降誕の聖夜竜]マハムート",
+    "unit_match_method": "exclusive_unit_id",
+    "role": {
+      "id": "1",
+      "label": "アタック",
+      "icon": "type_1.png"
+    },
+    "stats": {
+      "hp": null,
+      "atk": 846,
+      "ex": null,
+      "ex_up": null,
+      "ct": null,
+      "critical": null
+    },
+    "local_parameter_list": [
+      {
+        "parameter_type": 1,
+        "parameter_value": 846
+      }
+    ],
+    "skill_ids": {
+      "EX1": 10480041,
+      "EX2": 10480042,
+      "EX2+": "10480042_plus"
+    },
+    "abilities": [
+      {
+        "skill_type": "EX1",
+        "skill_id": 10480041,
+        "text": "ダメージ47％アップ/攻撃回数1回増加",
+        "effects_text": [
+          "ダメージ47％アップ",
+          "攻撃回数1回増加"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+47%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ダメージ47%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "攻撃回数の強化",
+            "display_value": "+1回",
+            "formula": "",
+            "value": {
+              "count": 1
+            },
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "攻撃回数1回増加",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2",
+        "skill_id": 10480042,
+        "text": "ダメージ1000％アップ（ラッシュ120以上の時、1100％アップ）",
+        "effects_text": [
+          "ダメージ1000％アップ（ラッシュ120以上の時、1100％アップ）"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+1000%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [
+              {
+                "type": "boost",
+                "text": "ラッシュ120以上の時、1100%",
+                "label": "強化"
+              }
+            ],
+            "raw": "ダメージ1000%アップ(ラッシュ120以上の時、1100%アップ)",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2+",
+        "skill_id": "10480042_plus",
+        "text": "ダメージ1250％アップ（ラッシュ120以上の時、1425％アップ）",
+        "effects_text": [
+          "ダメージ1250％アップ（ラッシュ120以上の時、1425％アップ）"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+1250%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [
+              {
+                "type": "boost",
+                "text": "ラッシュ120以上の時、1425%",
+                "label": "強化"
+              }
+            ],
+            "raw": "ダメージ1250%アップ(ラッシュ120以上の時、1425%アップ)",
+            "children": [],
+            "tags": []
+          }
+        ]
+      }
+    ],
+    "ability_raw": "EX1「ホーリーグラビテーション」のダメージ47％アップ/攻撃回数1回増加/\nEX2「ブラックホール・ベネディクション」のダメージ1000％アップ（ラッシュ120以上の時、1100％アップ）/\nEX2+「ホーリーナイト・シンギュラリティ」のダメージ1250％アップ（ラッシュ120以上の時、1425％アップ）",
+    "ability_full": "EX1「ホーリーグラビテーション」のダメージ47％アップ/攻撃回数1回増加/\nEX2「ブラックホール・ベネディクション」のダメージ1000％アップ（ラッシュ120以上の時、1100％アップ）/\nEX2+「ホーリーナイト・シンギュラリティ」のダメージ1250％アップ（ラッシュ120以上の時、1425％アップ）",
+    "phase_status": {
+      "phase": 7,
+      "limit_break_count": 4,
+      "resonance_count": 1,
+      "lv": 60,
+      "max_lv": 60
+    },
+    "acc_abilities": [
+      {
+        "skill_type": "EX1",
+        "skill_id": 10480041,
+        "text": "ダメージ47％アップ/攻撃回数1回増加",
+        "effects_text": [
+          "ダメージ47％アップ",
+          "攻撃回数1回増加"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+47%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ダメージ47%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "攻撃回数の強化",
+            "display_value": "+1回",
+            "formula": "",
+            "value": {
+              "count": 1
+            },
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "攻撃回数1回増加",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2",
+        "skill_id": 10480042,
+        "text": "ダメージ1000％アップ（ラッシュ120以上の時、1100％アップ）",
+        "effects_text": [
+          "ダメージ1000％アップ（ラッシュ120以上の時、1100％アップ）"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+1000%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [
+              {
+                "type": "boost",
+                "text": "ラッシュ120以上の時、1100%",
+                "label": "強化"
+              }
+            ],
+            "raw": "ダメージ1000%アップ(ラッシュ120以上の時、1100%アップ)",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2+",
+        "skill_id": "10480042_plus",
+        "text": "ダメージ1250％アップ（ラッシュ120以上の時、1425％アップ）",
+        "effects_text": [
+          "ダメージ1250％アップ（ラッシュ120以上の時、1425％アップ）"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+1250%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [
+              {
+                "type": "boost",
+                "text": "ラッシュ120以上の時、1425%",
+                "label": "強化"
+              }
+            ],
+            "raw": "ダメージ1250%アップ(ラッシュ120以上の時、1425%アップ)",
+            "children": [],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "EquipDetail",
+    "accessory_name": "トワ先生の白いリボンローズ",
+    "equip_id": 3300300,
+    "illust_id": "equip_3300300",
+    "rarity": 3,
+    "unit_id": 1014005,
+    "game_unit_id": 1014005,
+    "unit_illust_id": 1014005,
+    "character_id": 14,
+    "character_name": "トワ先生",
+    "unit_name": "聖夜に永遠の愛を",
+    "exclusive_unit_name": "[聖夜に永遠の愛を]トワ先生",
+    "unit_match_method": "exclusive_unit_id",
+    "role": {
+      "id": "4",
+      "label": "サポート",
+      "icon": "type_4.png"
+    },
+    "stats": {
+      "hp": null,
+      "atk": null,
+      "ex": null,
+      "ex_up": 58,
+      "ct": null,
+      "critical": null
+    },
+    "local_parameter_list": [
+      {
+        "parameter_type": 2,
+        "parameter_value": 58
+      }
+    ],
+    "skill_ids": {
+      "EX1": 10140051,
+      "EX2": 10140052
+    },
+    "abilities": [
+      {
+        "skill_type": "EX1",
+        "skill_id": 10140051,
+        "text": "ダメージ30％アップ",
+        "effects_text": [
+          "ダメージ30％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+30%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ダメージ30%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2",
+        "skill_id": 10140052,
+        "text": "ATKアップを50％+自身の基礎ATK200ごと×9％アップ/ATKアップの最大値を150％アップ",
+        "effects_text": [
+          "ATKアップを50％+自身の基礎ATK200ごと×9％アップ",
+          "ATKアップの最大値を150％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+50%",
+            "formula": "50%+自身の基礎ATK200ごと×9%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ATKアップを50%+自身の基礎ATK200ごと×9%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATK最大値強化",
+            "display_value": "150%",
+            "formula": "150%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ATKアップの最大値を150%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      }
+    ],
+    "ability_raw": "EX1「ウィッシュオーナメント」のダメージ30％アップ/\nEX2「メリーオーバーブースト」のATKアップを50％+自身の基礎ATK200ごと×9％アップ/ATKアップの最大値を150％アップ",
+    "ability_full": "EX1「ウィッシュオーナメント」のダメージ30％アップ/\nEX2「メリーオーバーブースト」のATKアップを50％+自身の基礎ATK200ごと×9％アップ/ATKアップの最大値を150％アップ",
+    "phase_status": {
+      "phase": 7,
+      "limit_break_count": 4,
+      "resonance_count": 1,
+      "lv": 60,
+      "max_lv": 60
+    },
+    "acc_abilities": [
+      {
+        "skill_type": "EX1",
+        "skill_id": 10140051,
+        "text": "ダメージ30％アップ",
+        "effects_text": [
+          "ダメージ30％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+30%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ダメージ30%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2",
+        "skill_id": 10140052,
+        "text": "ATKアップを50％+自身の基礎ATK200ごと×9％アップ/ATKアップの最大値を150％アップ",
+        "effects_text": [
+          "ATKアップを50％+自身の基礎ATK200ごと×9％アップ",
+          "ATKアップの最大値を150％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+50%",
+            "formula": "50%+自身の基礎ATK200ごと×9%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ATKアップを50%+自身の基礎ATK200ごと×9%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATK最大値強化",
+            "display_value": "150%",
+            "formula": "150%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ATKアップの最大値を150%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "EquipDetail",
+    "accessory_name": "メイプルのトナカイ姿人形",
+    "equip_id": 3300301,
+    "illust_id": "equip_3300301",
+    "rarity": 3,
+    "unit_id": 1090003,
+    "game_unit_id": 1090003,
+    "unit_illust_id": 1090003,
+    "character_id": 90,
+    "character_name": "メイプル",
+    "unit_name": "冬界統覇の妹魔王",
+    "exclusive_unit_name": "[冬界統覇の妹魔王]メイプル",
+    "unit_match_method": "exclusive_unit_id",
+    "role": {
+      "id": "2",
+      "label": "スピード",
+      "icon": "type_2.png"
+    },
+    "stats": {
+      "hp": null,
+      "atk": null,
+      "ex": 116,
+      "ex_up": null,
+      "ct": null,
+      "critical": null
+    },
+    "local_parameter_list": [
+      {
+        "parameter_type": 4,
+        "parameter_value": 116
+      }
+    ],
+    "skill_ids": {
+      "EX1": 10900031,
+      "EX2": 10900032
+    },
+    "abilities": [
+      {
+        "skill_type": "EX1",
+        "skill_id": 10900031,
+        "text": "ダメージ115％アップ",
+        "effects_text": [
+          "ダメージ115％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+115%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ダメージ115%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2",
+        "skill_id": 10900032,
+        "text": "ATKアップを25％+自身の基礎ATK200ごと×7％アップ/ATKアップの最大値を100％アップ",
+        "effects_text": [
+          "ATKアップを25％+自身の基礎ATK200ごと×7％アップ",
+          "ATKアップの最大値を100％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+25%",
+            "formula": "25%+自身の基礎ATK200ごと×7%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ATKアップを25%+自身の基礎ATK200ごと×7%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATK最大値強化",
+            "display_value": "100%",
+            "formula": "100%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ATKアップの最大値を100%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      }
+    ],
+    "ability_raw": "EX1「ジングルカタストロフ」のダメージ115％アップ/\nEX2「ユールエンドブリンガー」のATKアップを25％+自身の基礎ATK200ごと×7％アップ/ATKアップの最大値を100％アップ",
+    "ability_full": "EX1「ジングルカタストロフ」のダメージ115％アップ/\nEX2「ユールエンドブリンガー」のATKアップを25％+自身の基礎ATK200ごと×7％アップ/ATKアップの最大値を100％アップ",
+    "phase_status": {
+      "phase": 7,
+      "limit_break_count": 4,
+      "resonance_count": 1,
+      "lv": 60,
+      "max_lv": 60
+    },
+    "acc_abilities": [
+      {
+        "skill_type": "EX1",
+        "skill_id": 10900031,
+        "text": "ダメージ115％アップ",
+        "effects_text": [
+          "ダメージ115％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+115%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ダメージ115%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2",
+        "skill_id": 10900032,
+        "text": "ATKアップを25％+自身の基礎ATK200ごと×7％アップ/ATKアップの最大値を100％アップ",
+        "effects_text": [
+          "ATKアップを25％+自身の基礎ATK200ごと×7％アップ",
+          "ATKアップの最大値を100％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+25%",
+            "formula": "25%+自身の基礎ATK200ごと×7%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ATKアップを25%+自身の基礎ATK200ごと×7%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATK最大値強化",
+            "display_value": "100%",
+            "formula": "100%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ATKアップの最大値を100%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      }
+    ]
   }
 ]

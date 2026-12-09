@@ -12531,7 +12531,7 @@
         "raw": "スキル再使用時間60CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -14333,6 +14333,271 @@
           }
         ],
         "raw": "異なるタイプの味方を4体以上編成している時、自身の右1レーンにいる水属性の味方の通常攻撃・EXスキルによるラッシュ増加数が倍になる(5CT) ※この効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1014005,
+    "game_unit_id": 1014005,
+    "unit_illust_id": 1014005,
+    "is_awake_unit": 0,
+    "skill_id": 10140051,
+    "skill_type": "EX1",
+    "name": "ウィッシュオーナメント",
+    "icon_id": 302,
+    "cost_ex_gauge": 100,
+    "skill_detail": "敵全体に60％のダメージ/雷属性またはヒールタイプの味方のノーツを4～4前方に移動/EXゲージが200以上の状態で使用した時、雷属性またはヒールタイプの味方の行動CT15％短縮（10CT） ※2つの条件を満たした場合でも効果は重複しない",
+    "effects": [
+      {
+        "display_value": "60%",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 60,
+          "hit": 1
+        },
+        "effect_class": "main",
+        "target": "敵全体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "all"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵全体に60%のダメージ",
+        "children": [],
+        "tags": [
+          "全体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "4",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 4,
+          "max": 4
+        },
+        "effect_class": "note",
+        "target": "雷属性またはヒールタイプの味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "role": 5
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "雷属性またはヒールタイプの味方のノーツを4～4前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "15%",
+        "formula": "",
+        "type": "行動CT短縮",
+        "value": {
+          "rate": 15
+        },
+        "effect_class": "buff",
+        "target": "雷属性またはヒールタイプの味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "role": 5
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 10
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "EXゲージが200以上の状態で使用した時",
+            "label": "発動条件"
+          },
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "EXゲージが200以上の状態で使用した時、雷属性またはヒールタイプの味方の行動CT15%短縮(10CT) ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1014005,
+    "game_unit_id": 1014005,
+    "unit_illust_id": 1014005,
+    "is_awake_unit": 0,
+    "skill_id": 10140052,
+    "skill_type": "EX2",
+    "name": "メリーオーバーブースト",
+    "icon_id": 357,
+    "cost_ex_gauge": 200,
+    "skill_detail": "雷属性の味方のATKを100％＋自身の基礎ATK200ごと×18％アップ（30CT）（最大300％）/クリティカル時のダメージ倍率を30％加算。さらに1バトル中、自身のEXスキル2の使用が2回目以降の時、自身のEXスキル2を使用する度にクリティカル時のダメージ倍率を10％ずつ加算する（25CT）（合計最大80％）/雷属性またはヒールタイプのノーツを7～7前方に移動 ※2つの条件を満たした場合でもノーツ移動効果は重複しない/自身を含む雷属性の味方と3体以上ユニゾン時、自身のEX消費量20減少（次ターン以降EXスキル1回発動まで）",
+    "effects": [
+      {
+        "display_value": "100%～300%",
+        "formula": "100%＋自身の基礎ATK200ごと×18% (最大300%)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 18
+        },
+        "effect_class": "buff",
+        "target": "雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "self_atk",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "雷属性の味方のATKを100%＋自身の基礎ATK200ごと×18%アップ(30CT)(最大300%)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "30%～80%",
+        "formula": "30%+10%×n (合計最大80%)",
+        "type": "クリティカルダメージアップ",
+        "value": {
+          "rate": 30,
+          "max_rate": 80
+        },
+        "effect_class": "buff",
+        "target": "雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ex_use_count",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [
+          {
+            "type": "boost",
+            "text": "自身のEX2使用毎に効果量+10% (2回目以降)",
+            "label": "強化"
+          }
+        ],
+        "raw": "クリティカル時のダメージ倍率を30%加算。さらに1バトル中、自身のEXスキル2の使用が2回目以降の時、自身のEXスキル2を使用する度にクリティカル時のダメージ倍率を10%ずつ加算する(25CT)(合計最大80%)",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "7",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 7,
+          "max": 7
+        },
+        "effect_class": "note",
+        "target": "雷属性またはヒールタイプ",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "role": 5
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でもノーツ移動効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "雷属性またはヒールタイプのノーツを7～7前方に移動 ※2つの条件を満たした場合でもノーツ移動効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "20",
+        "formula": "",
+        "type": "EX消費量減少",
+        "value": {
+          "amount": 20
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む雷属性の味方と3体以上ユニゾン時",
+            "label": "発動条件"
+          },
+          {
+            "type": "expire",
+            "text": "次ターン以降EXスキル1回発動まで",
+            "label": "回数"
+          }
+        ],
+        "raw": "自身を含む雷属性の味方と3体以上ユニゾン時、自身のEX消費量20減少(次ターン以降EXスキル1回発動まで)",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -18326,7 +18591,7 @@
         "raw": "スキル再使用時間12CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -28171,7 +28436,7 @@
         "raw": "スキル再使用時間12CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -28616,15 +28881,11 @@
         "type": "スキル再使用時間",
         "value": {},
         "effect_class": "debuff",
-        "target": "メイン属性が闇属性の味方",
+        "target": "自身",
         "target_branches": [
           {
-            "side": "ally",
-            "scope": "all",
-            "attr": 5,
-            "specials": [
-              "main_attr"
-            ]
+            "side": "self",
+            "scope": "self"
           }
         ],
         "scale_refs": [],
@@ -28633,7 +28894,7 @@
         "raw": "スキル再使用時間6CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -34014,7 +34275,7 @@
         "raw": "スキル再使用時間12CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -36670,6 +36931,416 @@
         "duration": null,
         "notes": [],
         "raw": "味方全体のノーツを4～4前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1048004,
+    "game_unit_id": 1048004,
+    "unit_illust_id": 1048004,
+    "is_awake_unit": 0,
+    "skill_id": 10480041,
+    "skill_type": "EX1",
+    "name": "ホーリーグラビテーション",
+    "icon_id": 101,
+    "cost_ex_gauge": 100,
+    "skill_detail": "敵単体に94％×6回のダメージ/ノーツを5後方に強制移動/被ダメージを魔族または雷属性の味方の数×8％（ラッシュ30以上の時、10％）増加（20CT） ※2つの条件を満たした場合でも効果は重複しない/自身を含む味方と3体以上ユニゾン時、雷属性の味方の行動CT10％短縮（20CT）",
+    "effects": [
+      {
+        "display_value": "94%×6回",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 94,
+          "hit": 6
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に94%×6回のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5",
+        "formula": "",
+        "type": "ノーツ強制移動",
+        "value": {
+          "min": 5,
+          "max": 5
+        },
+        "effect_class": "note",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "ノーツを5後方に強制移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "8%～40%",
+        "formula": "魔族または雷属性の味方の数×8%",
+        "type": "被ダメージアップ",
+        "value": {
+          "rate": 8
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 3
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 3
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "boost",
+            "text": "ラッシュ30以上の時、10%",
+            "label": "強化"
+          },
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "被ダメージを魔族または雷属性の味方の数×8%(ラッシュ30以上の時、10%)増加(20CT) ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "10%",
+        "formula": "",
+        "type": "行動CT短縮",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む味方と3体以上ユニゾン時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "自身を含む味方と3体以上ユニゾン時、雷属性の味方の行動CT10%短縮(20CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1048004,
+    "game_unit_id": 1048004,
+    "unit_illust_id": 1048004,
+    "is_awake_unit": 0,
+    "skill_id": 10480042,
+    "skill_type": "EX2",
+    "name": "ブラックホール・ベネディクション",
+    "icon_id": 100,
+    "cost_ex_gauge": 200,
+    "skill_detail": "敵単体に2000％（ラッシュ120以上の時、2200％）のダメージ/自身のATKをラッシュ数×5％（最大1000％）アップ（1CT）/対象のノーツが23以上の相手の場合、敵単体に帯電を付与（1CT）（優先発動）/スキル再使用時間5CT\n※帯電：雷属性からの被ダメージが20％増加",
+    "effects": [
+      {
+        "display_value": "2000%",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 2000,
+          "hit": 1
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "boost",
+            "text": "ラッシュ120以上の時、2200%",
+            "label": "強化"
+          }
+        ],
+        "raw": "敵単体に2000%(ラッシュ120以上の時、2200%)のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5%～1000%",
+        "formula": "ラッシュ数×5% (最大1000%)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 5
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "rush",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 1
+        },
+        "notes": [],
+        "raw": "自身のATKをラッシュ数×5%(最大1000%)アップ(1CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "",
+        "formula": "雷属性からの被ダメージが20％増加",
+        "type": "帯電",
+        "value": {},
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 1
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "対象のノーツが23以上の相手の場合",
+            "label": "発動条件"
+          },
+          {
+            "type": "property",
+            "text": "優先発動 ※スキル発動前に効果が発動する",
+            "label": "特性"
+          }
+        ],
+        "raw": "対象のノーツが23以上の相手の場合、敵単体に帯電を付与(1CT)(優先発動)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5CT",
+        "formula": "",
+        "type": "スキル再使用時間",
+        "value": {},
+        "effect_class": "debuff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "スキル再使用時間5CT",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1048004,
+    "game_unit_id": 1048004,
+    "unit_illust_id": 1048004,
+    "is_awake_unit": 0,
+    "skill_id": "10480042_plus",
+    "skill_type": "EX2+",
+    "name": "ホーリーナイト・シンギュラリティ",
+    "icon_id": 100,
+    "cost_ex_gauge": 200,
+    "skill_detail": "敵単体に2500％（ラッシュ120以上の時、2850％）のダメージ/自身のATKをラッシュ数×5％（最大1000％）アップ（1CT）/対象のノーツが23以上の相手の場合、敵単体に帯電を付与（1CT）（優先発動）/スキル再使用時間5CT\n※帯電：雷属性からの被ダメージが20％増加",
+    "effects": [
+      {
+        "display_value": "2500%",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 2500,
+          "hit": 1
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "boost",
+            "text": "ラッシュ120以上の時、2850%",
+            "label": "強化"
+          }
+        ],
+        "raw": "敵単体に2500%(ラッシュ120以上の時、2850%)のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5%～1000%",
+        "formula": "ラッシュ数×5% (最大1000%)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 5
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "rush",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 1
+        },
+        "notes": [],
+        "raw": "自身のATKをラッシュ数×5%(最大1000%)アップ(1CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "",
+        "formula": "雷属性からの被ダメージが20％増加",
+        "type": "帯電",
+        "value": {},
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 1
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "対象のノーツが23以上の相手の場合",
+            "label": "発動条件"
+          },
+          {
+            "type": "property",
+            "text": "優先発動 ※スキル発動前に効果が発動する",
+            "label": "特性"
+          }
+        ],
+        "raw": "対象のノーツが23以上の相手の場合、敵単体に帯電を付与(1CT)(優先発動)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5CT",
+        "formula": "",
+        "type": "スキル再使用時間",
+        "value": {},
+        "effect_class": "debuff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -39468,7 +40139,7 @@
         "raw": "スキル再使用時間60CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -41934,11 +42605,11 @@
         "type": "スキル再使用時間",
         "value": {},
         "effect_class": "debuff",
-        "target": "敵単体",
+        "target": "自身",
         "target_branches": [
           {
-            "side": "enemy",
-            "scope": "single"
+            "side": "self",
+            "scope": "self"
           }
         ],
         "scale_refs": [],
@@ -41947,7 +42618,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -48459,7 +49130,7 @@
         "raw": "スキル再使用時間12CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -50563,7 +51234,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -54972,7 +55643,7 @@
         "raw": "スキル再使用時間60CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -56430,11 +57101,11 @@
         "type": "スキル再使用時間",
         "value": {},
         "effect_class": "debuff",
-        "target": "敵単体",
+        "target": "自身",
         "target_branches": [
           {
-            "side": "enemy",
-            "scope": "single"
+            "side": "self",
+            "scope": "self"
           }
         ],
         "scale_refs": [],
@@ -56443,7 +57114,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -57852,6 +58523,277 @@
     ]
   },
   {
+    "unit_id": 1090003,
+    "game_unit_id": 1090003,
+    "unit_illust_id": 1090003,
+    "is_awake_unit": 0,
+    "skill_id": 10900031,
+    "skill_type": "EX1",
+    "name": "ジングルカタストロフ",
+    "icon_id": 101,
+    "cost_ex_gauge": 100,
+    "skill_detail": "敵単体に230％×2回のダメージ/自身の左1レーンにいる味方のEX消費量15減少（EXスキル1回発動まで）/自身の右1レーンにいる味方のクリティカル20％加算（20CT）/自身の左右1レーンにいる味方のノーツを5～5前方に移動/雷属性の味方を3体以上編成している時、自身のEX上昇を40アップ（25CT）",
+    "effects": [
+      {
+        "display_value": "230%×2回",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 230,
+          "hit": 2
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に230%×2回のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "15",
+        "formula": "",
+        "type": "EX消費量減少",
+        "value": {
+          "amount": 15
+        },
+        "effect_class": "buff",
+        "target": "自身の左1レーンにいる味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "single",
+            "lane": "left",
+            "lane_count": 1,
+            "specials": []
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "expire",
+            "text": "EXスキル1回発動まで",
+            "label": "回数"
+          }
+        ],
+        "raw": "自身の左1レーンにいる味方のEX消費量15減少(EXスキル1回発動まで)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "20%",
+        "formula": "",
+        "type": "クリティカル率アップ",
+        "value": {
+          "rate": 20
+        },
+        "effect_class": "buff",
+        "target": "自身の右1レーンにいる味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "single",
+            "lane": "right",
+            "lane_count": 1,
+            "specials": []
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [],
+        "raw": "自身の右1レーンにいる味方のクリティカル20%加算(20CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 5,
+          "max": 5
+        },
+        "effect_class": "note",
+        "target": "自身の左右1レーンにいる味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "multi",
+            "lane": "both",
+            "lane_count": 1,
+            "specials": []
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "自身の左右1レーンにいる味方のノーツを5～5前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "40",
+        "formula": "",
+        "type": "EX上昇アップ",
+        "value": {
+          "amount": 40
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "雷属性の味方を3体以上編成している時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "雷属性の味方を3体以上編成している時、自身のEX上昇を40アップ(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1090003,
+    "game_unit_id": 1090003,
+    "unit_illust_id": 1090003,
+    "is_awake_unit": 0,
+    "skill_id": 10900032,
+    "skill_type": "EX2",
+    "name": "ユールエンドブリンガー",
+    "icon_id": 404,
+    "cost_ex_gauge": 200,
+    "skill_detail": "敵単体の被ダメージを雷属性の味方の数×8％増加（20CT）/雷属性の味方のATKを50％+自身の基礎ATK200ごと×14％アップ（30CT）（最大200％）/自身を含む味方と3体以上ユニゾン時、自身の行動終了後のノーツ戻り位置を前から2番目の味方と同じ位置にする（対象がいない場合、行動CT値を参照した位置に戻る）",
+    "effects": [
+      {
+        "display_value": "8%～40%",
+        "formula": "雷属性の味方の数×8%",
+        "type": "被ダメージアップ",
+        "value": {
+          "rate": 8
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 3
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [],
+        "raw": "敵単体の被ダメージを雷属性の味方の数×8%増加(20CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "50%～200%",
+        "formula": "50%+自身の基礎ATK200ごと×14% (合計最大200% ※基礎ATK2200以上)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 14
+        },
+        "effect_class": "buff",
+        "target": "雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "self_atk",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "雷属性の味方のATKを50%+自身の基礎ATK200ごと×14%アップ(30CT)(最大200%)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "前から2番目の味方と同じ位置に移動",
+        "formula": "",
+        "type": "ノーツ戻り位置変更",
+        "value": {},
+        "effect_class": "note",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む味方と3体以上ユニゾン時",
+            "label": "発動条件"
+          },
+          {
+            "type": "condition",
+            "text": "対象がいる場合に限る",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "自身を含む味方と3体以上ユニゾン時、自身の行動終了後のノーツ戻り位置を前から2番目の味方と同じ位置にする(対象がいない場合、行動CT値を参照した位置に戻る)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
     "unit_id": 1091001,
     "game_unit_id": 1091001,
     "unit_illust_id": 1091001,
@@ -58775,12 +59717,11 @@
         "type": "スキル再使用時間",
         "value": {},
         "effect_class": "debuff",
-        "target": "人間の味方",
+        "target": "自身",
         "target_branches": [
           {
-            "side": "ally",
-            "scope": "all",
-            "camp": 1
+            "side": "self",
+            "scope": "self"
           }
         ],
         "scale_refs": [],
@@ -58789,7 +59730,7 @@
         "raw": "スキル再使用時間6CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -61883,7 +62824,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -67195,7 +68136,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -67425,7 +68366,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -73715,7 +74656,7 @@
         "raw": "スキル再使用時間5CT  \n※このEXスキルは他星騎士から付与されたEX消費量減少の効果を受けない",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -79109,7 +80050,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -79263,7 +80204,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -81175,17 +82116,11 @@
         "type": "スキル再使用時間",
         "value": {},
         "effect_class": "debuff",
-        "target": "光属性または攻撃タイプ打撃の味方",
+        "target": "自身",
         "target_branches": [
           {
-            "side": "ally",
-            "scope": "all",
-            "attr": 4
-          },
-          {
-            "side": "ally",
-            "scope": "all",
-            "equip_type": 3
+            "side": "self",
+            "scope": "self"
           }
         ],
         "scale_refs": [],
@@ -81194,7 +82129,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -81360,17 +82295,11 @@
         "type": "スキル再使用時間",
         "value": {},
         "effect_class": "debuff",
-        "target": "光属性または攻撃タイプ打撃の味方",
+        "target": "自身",
         "target_branches": [
           {
-            "side": "ally",
-            "scope": "all",
-            "attr": 4
-          },
-          {
-            "side": "ally",
-            "scope": "all",
-            "equip_type": 3
+            "side": "self",
+            "scope": "self"
           }
         ],
         "scale_refs": [],
@@ -81379,7 +82308,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
@@ -82201,7 +83130,7 @@
         "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
-        "inherited_target": true
+        "inherited_target": false
       }
     ]
   },
