@@ -63086,6 +63086,410 @@
     ]
   },
   {
+    "unit_id": 1097002,
+    "game_unit_id": 1097002,
+    "unit_illust_id": 1097002,
+    "is_awake_unit": 0,
+    "skill_id": 10970021,
+    "skill_type": "EX1",
+    "name": "アジュールラプソディー",
+    "icon_id": 601,
+    "cost_ex_gauge": 100,
+    "skill_detail": "味方のHPを40％+魔族または水属性の味方の数×8％回復 ※2つの条件を満たした場合でも効果は重複しない/魔族または水属性の味方のATKを50％+自身のHP2000ごと×5％アップ（20CT）（最大100％） ※2つの条件を満たした場合でも効果は重複しない/自身の右2レーンにいる魔族または水属性の味方の行動CT20％短縮（5CT） ※2つの条件を満たした場合でも効果は重複しない/味方のHPがオーバーヒール状態（100％超）の時、魔族または水属性の味方のノーツを5～5前方に移動 ※2つの条件を満たした場合でもノーツ移動効果は重複しない",
+    "effects": [
+      {
+        "display_value": "48%～80%",
+        "formula": "40%+魔族または水属性の味方の数×8%",
+        "type": "HP回復",
+        "value": {
+          "base": 40,
+          "rate": 8
+        },
+        "effect_class": "main",
+        "target": "味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 3
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 2
+              }
+            ]
+          }
+        ],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "味方のHPを40%+魔族または水属性の味方の数×8%回復 ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "50%～100%",
+        "formula": "50%+自身のHP2000ごと×5% (合計最大100% ※HP20000以上)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 5
+        },
+        "effect_class": "buff",
+        "target": "魔族または水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "self_hp",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "魔族または水属性の味方のATKを50%+自身のHP2000ごと×5%アップ(20CT)(最大100%) ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "20%",
+        "formula": "",
+        "type": "行動CT短縮",
+        "value": {
+          "rate": 20
+        },
+        "effect_class": "buff",
+        "target": "自身の右2レーンにいる魔族または水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "multi",
+            "lane": "right",
+            "lane_count": 2,
+            "camp": 3,
+            "specials": []
+          },
+          {
+            "side": "ally",
+            "scope": "multi",
+            "lane": "right",
+            "lane_count": 2,
+            "attr": 2,
+            "specials": []
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 5
+        },
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "自身の右2レーンにいる魔族または水属性の味方の行動CT20%短縮(5CT) ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 5,
+          "max": 5
+        },
+        "effect_class": "note",
+        "target": "魔族または水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "味方のHPがオーバーヒール状態(100%超)の時",
+            "label": "発動条件"
+          },
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でもノーツ移動効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "味方のHPがオーバーヒール状態(100%超)の時、魔族または水属性の味方のノーツを5～5前方に移動 ※2つの条件を満たした場合でもノーツ移動効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1097002,
+    "game_unit_id": 1097002,
+    "unit_illust_id": 1097002,
+    "is_awake_unit": 0,
+    "skill_id": 10970022,
+    "skill_type": "EX2",
+    "name": "ムーンリットノクターン",
+    "icon_id": 601,
+    "cost_ex_gauge": 200,
+    "skill_detail": "味方のHPを50％+魔族または水属性の味方の数×10％回復/魔族または水属性の味方の行動CT15％短縮（10CT）（EXゲージが300以上の状態で使用した時、25CT）/ノーツを4～4前方に移動 ※2つの条件を満たした場合でも効果は重複しない/味方のHPがオーバーヒール状態（100％超）の時、味方全体のATKを100％+自身のHP2000ごと×16％アップ（20CT）（最大300％）/味方のHPがフルオーバーヒール状態（300％）の時、自身のEX消費量を魔族または水属性の味方の数×4減少（次ターン以降EXスキル1回発動まで） ※2つの条件を満たした場合でも効果は重複しない",
+    "effects": [
+      {
+        "display_value": "60%～100%",
+        "formula": "50%+魔族または水属性の味方の数×10%",
+        "type": "HP回復",
+        "value": {
+          "base": 50,
+          "rate": 10
+        },
+        "effect_class": "main",
+        "target": "味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 3
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 2
+              }
+            ]
+          }
+        ],
+        "duration": null,
+        "notes": [],
+        "raw": "味方のHPを50%+魔族または水属性の味方の数×10%回復",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "15%",
+        "formula": "",
+        "type": "行動CT短縮",
+        "value": {
+          "rate": 15
+        },
+        "effect_class": "buff",
+        "target": "魔族または水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 10
+        },
+        "notes": [
+          {
+            "type": "boost",
+            "text": "EXゲージが300以上の状態で使用した時、25CT",
+            "label": "強化"
+          }
+        ],
+        "raw": "魔族または水属性の味方の行動CT15%短縮(10CT)(EXゲージが300以上の状態で使用した時、25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "4",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 4,
+          "max": 4
+        },
+        "effect_class": "note",
+        "target": "魔族または水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "ノーツを4～4前方に移動 ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "100%～300%",
+        "formula": "100%+自身のHP2000ごと×16% (合計最大300% ※HP26000以上)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 16
+        },
+        "effect_class": "buff",
+        "target": "味方全体",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "self_hp",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "味方のHPがオーバーヒール状態(100%超)の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "味方のHPがオーバーヒール状態(100%超)の時、味方全体のATKを100%+自身のHP2000ごと×16%アップ(20CT)(最大300%)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "4～20",
+        "formula": "魔族または水属性の味方の数×4",
+        "type": "EX消費量減少",
+        "value": {
+          "amount": 4
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 3
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 2
+              }
+            ]
+          }
+        ],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "味方のHPがフルオーバーヒール状態(300%)の時",
+            "label": "発動条件"
+          },
+          {
+            "type": "expire",
+            "text": "次ターン以降EXスキル1回発動まで",
+            "label": "回数"
+          },
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "味方のHPがフルオーバーヒール状態(300%)の時、自身のEX消費量を魔族または水属性の味方の数×4減少(次ターン以降EXスキル1回発動まで) ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
     "unit_id": 1098001,
     "game_unit_id": 1098001,
     "unit_illust_id": 1098001,
@@ -70735,6 +71139,288 @@
           }
         ],
         "raw": "ラッシュ数が50以上の時、自身の行動CTを20%短縮(1CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1117002,
+    "game_unit_id": 1117002,
+    "unit_illust_id": 1117002,
+    "is_awake_unit": 0,
+    "skill_id": 11170021,
+    "skill_type": "EX1",
+    "name": "レイジング・トレント",
+    "icon_id": 101,
+    "cost_ex_gauge": 100,
+    "skill_detail": "敵単体に94％×6回のダメージ/スタンゲージ3減少/自身のクリティカル時のダメージ倍率を魔族または水属性の味方の数×8％（EXゲージが200以上の状態で使用した時、10％）加算（20CT） ※2つの条件を満たした場合でも効果は重複しない/味方のHPがオーバーヒール状態（100％超）の時、魔族または水属性の味方のノーツを4～4前方に移動",
+    "effects": [
+      {
+        "display_value": "94%×6回",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 94,
+          "hit": 6
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に94%×6回のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "3",
+        "formula": "スタンゲージが0になるとスタン状態になる",
+        "type": "スタンゲージ減少",
+        "value": {
+          "amount": 3
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "スタンゲージ3減少",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "8%～40%",
+        "formula": "魔族または水属性の味方の数×8%",
+        "type": "クリティカルダメージアップ",
+        "value": {
+          "rate": 8
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 3
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 2
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "boost",
+            "text": "EXゲージが200以上の状態で使用した時、10%",
+            "label": "強化"
+          },
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "自身のクリティカル時のダメージ倍率を魔族または水属性の味方の数×8%(EXゲージが200以上の状態で使用した時、10%)加算(20CT) ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "4",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 4,
+          "max": 4
+        },
+        "effect_class": "note",
+        "target": "魔族または水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "味方のHPがオーバーヒール状態(100%超)の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "味方のHPがオーバーヒール状態(100%超)の時、魔族または水属性の味方のノーツを4～4前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1117002,
+    "game_unit_id": 1117002,
+    "unit_illust_id": 1117002,
+    "is_awake_unit": 0,
+    "skill_id": 11170022,
+    "skill_type": "EX2",
+    "name": "ヴォイド・メイルストローム",
+    "icon_id": 100,
+    "cost_ex_gauge": 200,
+    "skill_detail": "敵単体に2500％（味方のHPがフルオーバーヒール状態（300％）の時、2850％）のダメージ/自身のATKを1バトル中の敵のスタンゲージが0になった回数×125％（最大1000％）アップ（1CT）/自身を含む魔族または水属性の味方と3体以上ユニゾン時、敵単体に混沌を付与（1CT）（優先発動）/スキル再使用時間5CT\n※混沌：魔族からの被ダメージが20％増加",
+    "effects": [
+      {
+        "display_value": "2500%",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 2500,
+          "hit": 1
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "boost",
+            "text": "味方のHPがフルオーバーヒール状態(300%)の時、2850%",
+            "label": "強化"
+          }
+        ],
+        "raw": "敵単体に2500%(味方のHPがフルオーバーヒール状態(300%)の時、2850%)のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "125%～1000%",
+        "formula": "1バトル中の敵のスタンゲージが0になった回数×125% (最大1000%)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 125
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "stun_gauge",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 1
+        },
+        "notes": [],
+        "raw": "自身のATKを1バトル中の敵のスタンゲージが0になった回数×125%(最大1000%)アップ(1CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "",
+        "formula": "魔族からの被ダメージが20％増加",
+        "type": "混沌",
+        "value": {},
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 1
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む魔族または水属性の味方と3体以上ユニゾン時",
+            "label": "発動条件"
+          },
+          {
+            "type": "property",
+            "text": "優先発動 ※スキル発動前に効果が発動する",
+            "label": "特性"
+          }
+        ],
+        "raw": "自身を含む魔族または水属性の味方と3体以上ユニゾン時、敵単体に混沌を付与(1CT)(優先発動)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5CT",
+        "formula": "",
+        "type": "スキル再使用時間",
+        "value": {},
+        "effect_class": "debuff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "スキル再使用時間5CT",
         "children": [],
         "tags": [],
         "inherited_target": false

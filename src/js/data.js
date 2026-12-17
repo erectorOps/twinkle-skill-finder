@@ -211,6 +211,7 @@ export const effectTypes = [
   { id: "frostbite",               label: "凍傷",                           short: "凍傷",           klass: "debuff" },
   { id: "unique_gauge_down",       label: "固有ゲージ減少",                 short: "固有ゲージ減少", klass: "debuff" },
   { id: "judgement",               label: "審判",                           short: "審判",           klass: "debuff" },
+  { id: "chaos",                   label: "混沌",                           short: "混沌",           klass: "debuff" },
   { id: "seal",                    label: "封印",                           short: "封印",           klass: "debuff" },
   { id: "electrified",             label: "帯電",                           short: "帯電",           klass: "debuff" },
   { id: "weakness_attribute",      label: "弱点属性",                       short: "弱点属性",       klass: "debuff" },

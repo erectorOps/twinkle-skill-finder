@@ -81,6 +81,7 @@ const SPECIAL_DAMAGE_TAKEN_STATUS_NAMES = [
   "帯電",
   "聖痕",
   "審判",
+  "混沌",
   "破砕",
   "裂傷",
   "魔障",
