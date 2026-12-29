@@ -1954,7 +1954,7 @@
     "name": "ナイトレイドハグ",
     "icon_id": 101,
     "cost_ex_gauge": 100,
-    "skill_detail": "敵単体に94％×6回のダメージ/自身のATK124％アップ（40CT）/味方全体のノーツを3前方に移動",
+    "skill_detail": "敵単体に94％×6回のダメージ/自身のATK124％アップ（40CT）/行動CT10％短縮（10CT）/味方全体のノーツを3～3前方に移動",
     "effects": [
       {
         "display_value": "94%×6回",
@@ -2008,6 +2008,31 @@
         "inherited_target": false
       },
       {
+        "display_value": "10%",
+        "formula": "",
+        "type": "行動CT短縮",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 10
+        },
+        "notes": [],
+        "raw": "行動CT10%短縮(10CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
         "display_value": "3",
         "formula": "",
         "type": "ノーツ移動",
@@ -2026,7 +2051,7 @@
         "scale_refs": [],
         "duration": null,
         "notes": [],
-        "raw": "味方全体のノーツを3前方に移動",
+        "raw": "味方全体のノーツを3～3前方に移動",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -2043,10 +2068,10 @@
     "name": "シャドウストローク",
     "icon_id": 100,
     "cost_ex_gauge": 200,
-    "skill_detail": "対象とその左右2レーンにいる敵すべてに200％のダメージ（ノーツが10以下の相手の場合、302％のダメージ/10～10ノックバック（レーン隣接している敵は対象レーンから離れるほどノックバック量は-1ずつ減少））/闇属性の味方のノーツを8～8前方に移動",
+    "skill_detail": "対象とその左右2レーンにいる敵すべてに300％のダメージ（ノーツが10以下の相手の場合、450％のダメージ/10～10ノックバック（レーン隣接している敵は対象レーンから離れるほどノックバック量は-1ずつ減少））/闇属性の味方のノーツを8～8前方に移動",
     "effects": [
       {
-        "display_value": "200%",
+        "display_value": "300%",
         "formula": "",
         "type": "ダメージ",
         "value": {},
@@ -2056,7 +2081,7 @@
         "notes": [
           {
             "type": "boost",
-            "text": "ノーツが10以下の相手の場合、302%",
+            "text": "ノーツが10以下の相手の場合、450%",
             "label": "強化"
           }
         ],
@@ -10633,7 +10658,7 @@
     "name": "バミューダデルタ",
     "icon_id": 705,
     "cost_ex_gauge": 100,
-    "skill_detail": "行動CTが一番遅い味方のノーツを前から2番目の味方と同じ位置に移動/重さ56％アップ（40CT）/被ダメージ13.2％軽減（40CT）",
+    "skill_detail": "行動CTが一番遅い味方のノーツを前から2番目の味方と同じ位置に移動/行動CT10％短縮（30CT）/重さ56％アップ（40CT）/被ダメージ13.2％軽減（40CT）",
     "effects": [
       {
         "display_value": "前から2番目の味方と同じ位置",
@@ -10654,6 +10679,30 @@
         "children": [],
         "tags": [],
         "inherited_target": false
+      },
+      {
+        "display_value": "10%",
+        "formula": "",
+        "type": "行動CT短縮",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "行動CTが一番遅い味方",
+        "target_branches": {
+          "side": "ally",
+          "scope": "single",
+          "order": "ct_slowest"
+        },
+        "scale_refs": [],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "行動CT10%短縮(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
       },
       {
         "display_value": "56%",
@@ -10715,7 +10764,7 @@
     "name": "サブマリンガンマ",
     "icon_id": 300,
     "cost_ex_gauge": 200,
-    "skill_detail": "闇属性の味方のATK218％アップ（40CT）/ノーツを前方に10～10移動",
+    "skill_detail": "闇属性の味方のATK218％アップ（40CT）/さらに闇属性の味方のATKを闇属性の味方の数×30％アップ（40CT）/ノーツを10～10前方に移動",
     "effects": [
       {
         "display_value": "218%",
@@ -10744,6 +10793,43 @@
         "inherited_target": false
       },
       {
+        "display_value": "30%～150%",
+        "formula": "闇属性の味方の数×30%",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 30
+        },
+        "effect_class": "buff",
+        "target": "闇属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 5
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 5
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 40
+        },
+        "notes": [],
+        "raw": "さらに闇属性の味方のATKを闇属性の味方の数×30%アップ(40CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
         "display_value": "10",
         "formula": "",
         "type": "ノーツ移動",
@@ -10763,7 +10849,7 @@
         "scale_refs": [],
         "duration": null,
         "notes": [],
-        "raw": "ノーツを前方に10～10移動",
+        "raw": "ノーツを10～10前方に移動",
         "children": [],
         "tags": [],
         "inherited_target": true
@@ -13429,7 +13515,7 @@
     "name": "上月神闘流――偃月",
     "icon_id": 107,
     "cost_ex_gauge": 100,
-    "skill_detail": "敵単体に336％のダメージ/100％の確率で強制スタン（5CT）/人間の味方のATK68％アップ（40CT）",
+    "skill_detail": "敵単体に336％のダメージ/100％の確率で強制スタン（5CT）/自身のEX上昇を人間の味方の数×12アップ（25CT）/人間の味方のATK150％アップ（40CT）",
     "effects": [
       {
         "display_value": "336%",
@@ -13489,11 +13575,47 @@
         "inherited_target": true
       },
       {
-        "display_value": "68%",
+        "display_value": "12～60",
+        "formula": "人間の味方の数×12",
+        "type": "EX上昇アップ",
+        "value": {
+          "amount": 12
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 1
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [],
+        "raw": "自身のEX上昇を人間の味方の数×12アップ(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "150%",
         "formula": "",
         "type": "ATKアップ",
         "value": {
-          "rate": 68
+          "rate": 150
         },
         "effect_class": "buff",
         "target": "人間の味方",
@@ -13509,7 +13631,7 @@
           "ct": 40
         },
         "notes": [],
-        "raw": "人間の味方のATK68%アップ(40CT)",
+        "raw": "人間の味方のATK150%アップ(40CT)",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -13526,7 +13648,7 @@
     "name": "上月神闘流奥義――朔夜",
     "icon_id": 199,
     "cost_ex_gauge": 200,
-    "skill_detail": "対象とその左右3レーンにいる敵すべてに276％のダメージ/スタンゲージ6減少/味方全体のノーツを前方に4～4（人間の場合、7～7）移動",
+    "skill_detail": "対象とその左右3レーンにいる敵すべてに276％のダメージ/スタンゲージ6減少/味方全体のノーツを4～4（人間の場合、7～7）前方に移動/人間の味方を3体以上編成している時、人間の味方の行動CT10％短縮（15CT）",
     "effects": [
       {
         "display_value": "276%",
@@ -13606,7 +13728,39 @@
             "label": "強化"
           }
         ],
-        "raw": "味方全体のノーツを前方に4～4(人間の場合、7～7)移動",
+        "raw": "味方全体のノーツを4～4(人間の場合、7～7)前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "10%",
+        "formula": "",
+        "type": "行動CT短縮",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "人間の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 1
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 15
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "人間の味方を3体以上編成している時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "人間の味方を3体以上編成している時、人間の味方の行動CT10%短縮(15CT)",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -34306,7 +34460,7 @@
     "name": "フォルトゥナフィーバー",
     "icon_id": 425,
     "cost_ex_gauge": 200,
-    "skill_detail": "敵全体に30％×8回のダメージ/対象とその左右1レーンにいる敵すべてに聖痕を付与（20CT）（優先発動）/魔族または光属性の味方のノーツを7～7前方に移動\n※聖痕：光属性からの被ダメージが20％増加",
+    "skill_detail": "敵全体に30％×8回のダメージ/対象とその左右1レーンにいる敵すべてに聖痕を付与（20CT）（優先発動）/攻撃タイプ魔法の味方のATKを200％アップ（30CT）/魔族または光属性の味方のノーツを7～7前方に移動 ※2つの条件を満たした場合でも効果は重複しない\n※聖痕：光属性からの被ダメージが20％増加",
     "effects": [
       {
         "display_value": "30%×8回",
@@ -34328,108 +34482,6 @@
         "duration": null,
         "notes": [],
         "raw": "敵全体に30%×8回のダメージ",
-        "children": [],
-        "tags": [
-          "全体攻撃"
-        ],
-        "inherited_target": false
-      },
-      {
-        "display_value": "",
-        "formula": "光属性からの被ダメージが20％増加",
-        "type": "聖痕",
-        "value": {},
-        "effect_class": "debuff",
-        "target": "対象とその左右1レーンにいる敵すべて",
-        "target_branches": [
-          {
-            "side": "enemy",
-            "scope": "multi",
-            "lane": "target_around",
-            "lane_count": 1,
-            "specials": []
-          }
-        ],
-        "scale_refs": [],
-        "duration": {
-          "ct": 20
-        },
-        "notes": [
-          {
-            "type": "property",
-            "text": "優先発動 ※スキル発動前に効果が発動する",
-            "label": "特性"
-          }
-        ],
-        "raw": "対象とその左右1レーンにいる敵すべてに聖痕を付与(20CT)(優先発動)",
-        "children": [],
-        "tags": [],
-        "inherited_target": false
-      },
-      {
-        "display_value": "7",
-        "formula": "",
-        "type": "ノーツ移動",
-        "value": {
-          "min": 7,
-          "max": 7
-        },
-        "effect_class": "note",
-        "target": "魔族または光属性の味方",
-        "target_branches": [
-          {
-            "side": "ally",
-            "scope": "all",
-            "camp": 3
-          },
-          {
-            "side": "ally",
-            "scope": "all",
-            "attr": 4
-          }
-        ],
-        "scale_refs": [],
-        "duration": null,
-        "notes": [],
-        "raw": "魔族または光属性の味方のノーツを7～7前方に移動",
-        "children": [],
-        "tags": [],
-        "inherited_target": false
-      }
-    ]
-  },
-  {
-    "unit_id": 1043002,
-    "game_unit_id": 1043002,
-    "unit_illust_id": 1043002,
-    "is_awake_unit": 0,
-    "skill_id": "10430022_plus",
-    "skill_type": "EX2+",
-    "name": "ジャックポットノヴァ",
-    "icon_id": 425,
-    "cost_ex_gauge": 200,
-    "skill_detail": "敵全体に30％×12回のダメージ/対象とその左右1レーンにいる敵すべてに聖痕を付与（20CT）（優先発動）/攻撃タイプ魔法の味方のATKを200％アップ（30CT）/魔族または光属性の味方のノーツを7～7前方に移動\n※聖痕：光属性からの被ダメージが20％増加",
-    "effects": [
-      {
-        "display_value": "30%×12回",
-        "formula": "",
-        "type": "ダメージ",
-        "value": {
-          "rate": 30,
-          "hit": 12
-        },
-        "effect_class": "main",
-        "target": "敵全体",
-        "target_branches": [
-          {
-            "side": "enemy",
-            "scope": "all"
-          }
-        ],
-        "scale_refs": [],
-        "duration": null,
-        "notes": [],
-        "raw": "敵全体に30%×12回のダメージ",
         "children": [],
         "tags": [
           "全体攻撃"
@@ -34518,8 +34570,148 @@
         ],
         "scale_refs": [],
         "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "魔族または光属性の味方のノーツを7～7前方に移動 ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1043002,
+    "game_unit_id": 1043002,
+    "unit_illust_id": 1043002,
+    "is_awake_unit": 0,
+    "skill_id": "10430022_plus",
+    "skill_type": "EX2+",
+    "name": "ジャックポットノヴァ",
+    "icon_id": 425,
+    "cost_ex_gauge": 200,
+    "skill_detail": "敵全体に30％×12回のダメージ/対象とその左右1レーンにいる敵すべてに聖痕を付与（20CT）（優先発動）/攻撃タイプ魔法の味方のATKを300％アップ（30CT）/魔族または光属性の味方のノーツを7～7前方に移動 ※2つの条件を満たした場合でも効果は重複しない\n※聖痕：光属性からの被ダメージが20％増加",
+    "effects": [
+      {
+        "display_value": "30%×12回",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 30,
+          "hit": 12
+        },
+        "effect_class": "main",
+        "target": "敵全体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "all"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
         "notes": [],
-        "raw": "魔族または光属性の味方のノーツを7～7前方に移動",
+        "raw": "敵全体に30%×12回のダメージ",
+        "children": [],
+        "tags": [
+          "全体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "",
+        "formula": "光属性からの被ダメージが20％増加",
+        "type": "聖痕",
+        "value": {},
+        "effect_class": "debuff",
+        "target": "対象とその左右1レーンにいる敵すべて",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "multi",
+            "lane": "target_around",
+            "lane_count": 1,
+            "specials": []
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "property",
+            "text": "優先発動 ※スキル発動前に効果が発動する",
+            "label": "特性"
+          }
+        ],
+        "raw": "対象とその左右1レーンにいる敵すべてに聖痕を付与(20CT)(優先発動)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "300%",
+        "formula": "",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 300
+        },
+        "effect_class": "buff",
+        "target": "攻撃タイプ魔法の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "equip_type": 1
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "攻撃タイプ魔法の味方のATKを300%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "7",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 7,
+          "max": 7
+        },
+        "effect_class": "note",
+        "target": "魔族または光属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 3
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 4
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "魔族または光属性の味方のノーツを7～7前方に移動 ※2つの条件を満たした場合でも効果は重複しない",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -35914,7 +36106,7 @@
     "name": "四転藤燕",
     "icon_id": 100,
     "cost_ex_gauge": 100,
-    "skill_detail": "敵単体に400％のダメージ/100％の確率で毒を付与（40CT）/自身の左1レーンにいる味方のノーツを3前方に移動/雷属性の味方を１体以上編成している時、一番後方の味方のノーツを10前方に移動",
+    "skill_detail": "敵単体に400％のダメージ/100％の確率で毒を付与（40CT）/自身の左右1レーンにいる味方のノーツを3～3前方に移動/雷属性の味方を1体以上編成している時、一番後方の味方のノーツを10前方に移動",
     "effects": [
       {
         "display_value": "400%",
@@ -35982,12 +36174,12 @@
           "max": 3
         },
         "effect_class": "note",
-        "target": "自身の左1レーンにいる味方",
+        "target": "自身の左右1レーンにいる味方",
         "target_branches": [
           {
             "side": "ally",
-            "scope": "single",
-            "lane": "left",
+            "scope": "multi",
+            "lane": "both",
             "lane_count": 1,
             "specials": []
           }
@@ -35995,7 +36187,7 @@
         "scale_refs": [],
         "duration": null,
         "notes": [],
-        "raw": "自身の左1レーンにいる味方のノーツを3前方に移動",
+        "raw": "自身の左右1レーンにいる味方のノーツを3～3前方に移動",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -36041,7 +36233,7 @@
     "name": "六頭蛇藤",
     "icon_id": 100,
     "cost_ex_gauge": 200,
-    "skill_detail": "敵単体に1340％のダメージ/自身のEX上昇を100アップ（25CT）/チャージ状態の時、自身の左右1レーンにいる味方にチャージ状態を付与",
+    "skill_detail": "敵単体に1340％のダメージ/自身のEX上昇を100アップ（25CT）/水属性または雷属性の味方のノーツを5～5前方に移動 ※2つの条件を満たした場合でもノーツ移動効果は重複しない/自身の左右1レーンにいる味方にチャージ状態を付与",
     "effects": [
       {
         "display_value": "1340%",
@@ -36095,6 +36287,42 @@
         "inherited_target": false
       },
       {
+        "display_value": "5",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 5,
+          "max": 5
+        },
+        "effect_class": "note",
+        "target": "水属性または雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でもノーツ移動効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "水属性または雷属性の味方のノーツを5～5前方に移動 ※2つの条件を満たした場合でもノーツ移動効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
         "display_value": "",
         "formula": "",
         "type": "チャージ",
@@ -36112,14 +36340,8 @@
         ],
         "scale_refs": [],
         "duration": null,
-        "notes": [
-          {
-            "type": "condition",
-            "text": "チャージ状態の時",
-            "label": "発動条件"
-          }
-        ],
-        "raw": "チャージ状態の時、自身の左右1レーンにいる味方にチャージ状態を付与",
+        "notes": [],
+        "raw": "自身の左右1レーンにいる味方にチャージ状態を付与",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -40051,7 +40273,7 @@
     "name": "魔導八式──プロメテウス",
     "icon_id": 100,
     "cost_ex_gauge": 100,
-    "skill_detail": "敵単体に336％のダメージ/自身のクリティカル20％加算（40CT）/魔族の味方のATK62％アップ（40CT）/前から2番目にいる味方のノーツを3前方に移動",
+    "skill_detail": "敵単体に336％のダメージ/自身のクリティカル20％加算（40CT）/魔族の味方のATK150％アップ（40CT）/前から2番目にいる味方のノーツを3前方に移動",
     "effects": [
       {
         "display_value": "336%",
@@ -40105,11 +40327,11 @@
         "inherited_target": false
       },
       {
-        "display_value": "62%",
+        "display_value": "150%",
         "formula": "",
         "type": "ATKアップ",
         "value": {
-          "rate": 62
+          "rate": 150
         },
         "effect_class": "buff",
         "target": "魔族の味方",
@@ -40125,7 +40347,7 @@
           "ct": 40
         },
         "notes": [],
-        "raw": "魔族の味方のATK62%アップ(40CT)",
+        "raw": "魔族の味方のATK150%アップ(40CT)",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -40165,7 +40387,7 @@
     "name": "魔導九式──炎神",
     "icon_id": 199,
     "cost_ex_gauge": 200,
-    "skill_detail": "対象とその左右3レーンにいる敵すべてに276％のダメージ/スタンゲージ6減少/味方全体のノーツを前方に2～6（魔族の場合、4～8）移動",
+    "skill_detail": "対象とその左右3レーンにいる敵すべてに276％のダメージ/スタンゲージ6減少/ネビュラの味方のATKをネビュラの味方の数×120％アップ（30CT）/味方全体のノーツを4～6（魔族の場合、8～8）前方に移動",
     "effects": [
       {
         "display_value": "276%",
@@ -40221,11 +40443,48 @@
         "inherited_target": true
       },
       {
-        "display_value": "2～6",
+        "display_value": "120%～600%",
+        "formula": "ネビュラの味方の数×120%",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 120
+        },
+        "effect_class": "buff",
+        "target": "ネビュラの味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "affiliation": 4
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "affiliation": 4
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "ネビュラの味方のATKをネビュラの味方の数×120%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "4～6",
         "formula": "",
         "type": "ノーツ移動",
         "value": {
-          "min": 2,
+          "min": 4,
           "max": 6
         },
         "effect_class": "note",
@@ -40241,11 +40500,11 @@
         "notes": [
           {
             "type": "boost",
-            "text": "魔族の場合、4～8",
+            "text": "魔族の場合、8",
             "label": "強化"
           }
         ],
-        "raw": "味方全体のノーツを前方に2～6(魔族の場合、4～8)移動",
+        "raw": "味方全体のノーツを4～6(魔族の場合、8～8)前方に移動",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -40649,7 +40908,7 @@
     "name": "ブリッツシュナイデン",
     "icon_id": 100,
     "cost_ex_gauge": 100,
-    "skill_detail": "敵単体に288％のダメージ/自身のクリティカル19.8％加算（40CT）",
+    "skill_detail": "敵単体に288％のダメージ/自身のクリティカル19.8％加算（40CT）/EX上昇を40アップ（25CT）",
     "effects": [
       {
         "display_value": "288%",
@@ -40701,6 +40960,31 @@
         "children": [],
         "tags": [],
         "inherited_target": false
+      },
+      {
+        "display_value": "40",
+        "formula": "",
+        "type": "EX上昇アップ",
+        "value": {
+          "amount": 40
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [],
+        "raw": "EX上昇を40アップ(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
       }
     ]
   },
@@ -40714,7 +40998,7 @@
     "name": "ケーニッヒオータイル",
     "icon_id": 101,
     "cost_ex_gauge": 200,
-    "skill_detail": "敵単体に332％×6回のダメージ/一番後方の味方のノーツを3前方に移動",
+    "skill_detail": "敵単体に332％×6回のダメージ/攻撃タイプ斬撃の味方のATK300％アップ（30CT）/一番後方の味方のノーツを7前方に移動",
     "effects": [
       {
         "display_value": "332%×6回",
@@ -40743,12 +41027,38 @@
         "inherited_target": false
       },
       {
-        "display_value": "3",
+        "display_value": "300%",
+        "formula": "",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 300
+        },
+        "effect_class": "buff",
+        "target": "攻撃タイプ斬撃の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "equip_type": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "攻撃タイプ斬撃の味方のATK300%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "7",
         "formula": "",
         "type": "ノーツ移動",
         "value": {
-          "min": 3,
-          "max": 3
+          "min": 7,
+          "max": 7
         },
         "effect_class": "note",
         "target": "一番後方の味方",
@@ -40760,7 +41070,7 @@
         "scale_refs": [],
         "duration": null,
         "notes": [],
-        "raw": "一番後方の味方のノーツを3前方に移動",
+        "raw": "一番後方の味方のノーツを7前方に移動",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -44592,14 +44902,14 @@
     "name": "ヒーリングソング",
     "icon_id": 601,
     "cost_ex_gauge": 100,
-    "skill_detail": "味方のHPを雷属性の味方の数×13.4％回復/自身の行動CT50％短縮（1CT）",
+    "skill_detail": "味方のHPを雷属性の味方の数×16％回復/自身の行動CT50％短縮（1CT）/雷属性の味方のノーツを4～4前方に移動",
     "effects": [
       {
-        "display_value": "13.4%～67%",
-        "formula": "雷属性の味方の数×13.4%",
+        "display_value": "16%～80%",
+        "formula": "雷属性の味方の数×16%",
         "type": "HP回復",
         "value": {
-          "rate": 13.4
+          "rate": 16
         },
         "effect_class": "main",
         "target": "味方",
@@ -44623,7 +44933,7 @@
         ],
         "duration": null,
         "notes": [],
-        "raw": "味方のHPを雷属性の味方の数×13.4%回復",
+        "raw": "味方のHPを雷属性の味方の数×16%回復",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -44652,6 +44962,31 @@
         "children": [],
         "tags": [],
         "inherited_target": false
+      },
+      {
+        "display_value": "4",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 4,
+          "max": 4
+        },
+        "effect_class": "note",
+        "target": "雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "雷属性の味方のノーツを4～4前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
       }
     ]
   },
@@ -44665,7 +45000,7 @@
     "name": "インスパイアボイス",
     "icon_id": 601,
     "cost_ex_gauge": 200,
-    "skill_detail": "味方のHPを50％+雷属性の味方の数×10％回復/雷属性の味方のATKを雷属性の味方の数×40％アップ（30CT）/味方のHPがオーバーヒール状態（100％超）の時、味方全体のクリティカルを雷属性の味方の数×10％加算（30CT）/味方のHPがフルオーバーヒール状態（300％）の時、敵単体のEXゲージを雷属性の味方の数×40吸収し、その内の50％味方のEXゲージを回復",
+    "skill_detail": "味方のHPを50％+雷属性の味方の数×10％回復/雷属性の味方のATKを雷属性の味方の数×40％アップ（30CT）/自身の右2レーンの味方のノーツを6～6前方に移動/味方のHPがオーバーヒール状態（100％超）の時、味方全体のクリティカルを雷属性の味方の数×10％加算（30CT）/味方のHPがフルオーバーヒール状態（300％）の時、敵単体のEXゲージを雷属性の味方の数×40吸収し、その内の50％味方のEXゲージを回復",
     "effects": [
       {
         "display_value": "60%～100%",
@@ -44735,6 +45070,33 @@
         },
         "notes": [],
         "raw": "雷属性の味方のATKを雷属性の味方の数×40%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "6",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 6,
+          "max": 6
+        },
+        "effect_class": "note",
+        "target": "自身の右2レーンの味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "multi",
+            "lane": "right",
+            "lane_count": 2,
+            "specials": []
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "自身の右2レーンの味方のノーツを6～6前方に移動",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -45133,7 +45495,7 @@
     "name": "セルフフォーメーション",
     "icon_id": 403,
     "cost_ex_gauge": 100,
-    "skill_detail": "敵単体の重さ20％ダウン（20CT）/200％のダメージ/前から2番目にいる味方のノーツを8前方に移動",
+    "skill_detail": "敵単体の重さ20％ダウン（20CT）/200％のダメージ/前から2番目にいる味方のノーツを8前方に移動/自身のEX消費量20減少（次ターン以降EXスキル1回発動まで）",
     "effects": [
       {
         "display_value": "20%",
@@ -45203,6 +45565,35 @@
         "duration": null,
         "notes": [],
         "raw": "前から2番目にいる味方のノーツを8前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "20",
+        "formula": "",
+        "type": "EX消費量減少",
+        "value": {
+          "amount": 20
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "expire",
+            "text": "次ターン以降EXスキル1回発動まで",
+            "label": "回数"
+          }
+        ],
+        "raw": "自身のEX消費量20減少(次ターン以降EXスキル1回発動まで)",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -65771,7 +66162,7 @@
     "name": "ライトニングアップビート",
     "icon_id": 101,
     "cost_ex_gauge": 100,
-    "skill_detail": "敵単体に94％×6回のダメージ/被ダメージを雷属性の味方の数×8％増加(20CT)/アタックタイプの味方のノーツを4前方に移動",
+    "skill_detail": "敵単体に94％×6回のダメージ/被ダメージを神族または雷属性の味方の数×8％増加（20CT） ※2つの条件を満たした場合でも効果は重複しない/アタックタイプの味方のノーツを4～4前方に移動",
     "effects": [
       {
         "display_value": "94%×6回",
@@ -65801,7 +66192,7 @@
       },
       {
         "display_value": "8%～40%",
-        "formula": "雷属性の味方の数×8%",
+        "formula": "神族または雷属性の味方の数×8%",
         "type": "被ダメージアップ",
         "value": {
           "rate": 8
@@ -65821,6 +66212,11 @@
               {
                 "side": "ally",
                 "scope": "all",
+                "camp": 2
+              },
+              {
+                "side": "ally",
+                "scope": "all",
                 "attr": 3
               }
             ]
@@ -65829,8 +66225,14 @@
         "duration": {
           "ct": 20
         },
-        "notes": [],
-        "raw": "被ダメージを雷属性の味方の数×8%増加(20CT)",
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "被ダメージを神族または雷属性の味方の数×8%増加(20CT) ※2つの条件を満たした場合でも効果は重複しない",
         "children": [],
         "tags": [],
         "inherited_target": true
@@ -65855,7 +66257,7 @@
         "scale_refs": [],
         "duration": null,
         "notes": [],
-        "raw": "アタックタイプの味方のノーツを4前方に移動",
+        "raw": "アタックタイプの味方のノーツを4～4前方に移動",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -65872,7 +66274,7 @@
     "name": "ラクライ・ブラストビート",
     "icon_id": 202,
     "cost_ex_gauge": 200,
-    "skill_detail": "対象とその左右1レーンにいる敵すべてに50％のダメージ/ノーツをタイムライン上15の位置にワープさせる【強制移動無効対象外】 ※指定の位置より後方の敵も15の位置にワープさせる/神族または雷属性の味方のATKを100％アップ（40CT）/クリティカルを神族または雷属性の味方の数×8.2％加算（40CT）※2つの条件を満たした場合でも効果は重複しない/雷属性の味方を3体以上編成している時、味方に4回の攻撃を無効化するバリアを張る（40CT）【バフ解除無効】",
+    "skill_detail": "対象とその左右1レーンにいる敵すべてに50％のダメージ/ノーツをタイムライン上15の位置にワープさせる【強制移動無効対象外】 ※指定の位置より後方の敵も15の位置にワープさせる/神族または雷属性の味方のATKを200％アップ（40CT）/クリティカルを神族または雷属性の味方の数×8.2％加算（40CT）※2つの条件を満たした場合でも効果は重複しない/雷属性の味方を3体以上編成している時、味方に4回の攻撃を無効化するバリアを張る（40CT）【バフ解除無効】",
     "effects": [
       {
         "display_value": "50%",
@@ -65937,11 +66339,11 @@
         "inherited_target": true
       },
       {
-        "display_value": "100%",
+        "display_value": "200%",
         "formula": "",
         "type": "ATKアップ",
         "value": {
-          "rate": 100
+          "rate": 200
         },
         "effect_class": "buff",
         "target": "神族または雷属性の味方",
@@ -65962,7 +66364,7 @@
           "ct": 40
         },
         "notes": [],
-        "raw": "神族または雷属性の味方のATKを100%アップ(40CT)",
+        "raw": "神族または雷属性の味方のATKを200%アップ(40CT)",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -70229,7 +70631,7 @@
     "name": "シャルラハロート・フリューゲル",
     "icon_id": 100,
     "cost_ex_gauge": 200,
-    "skill_detail": "対象の敵とノーツが前後6以内にいる敵すべてに400％のダメージ/自身のクリティカル時のダメージ倍率を人間または炎属性の味方の数×4％加算（10CT） ※2つの条件を満たした場合でも効果は重複しない/自身の行動CT20％（このスキルで攻撃がヒットした敵の数×4％減少）遅延（20CT）",
+    "skill_detail": "対象の敵とノーツが前後6以内にいる敵すべてに400％のダメージ/自身のクリティカル時のダメージ倍率を人間または炎属性の味方の数×8％加算（20CT） ※2つの条件を満たした場合でも効果は重複しない/自身の行動CT20％（このスキルで攻撃がヒットした敵の数×4％減少）遅延（20CT）",
     "effects": [
       {
         "display_value": "400%",
@@ -70257,11 +70659,11 @@
         "inherited_target": false
       },
       {
-        "display_value": "4%～20%",
-        "formula": "人間または炎属性の味方の数×4%",
+        "display_value": "8%～40%",
+        "formula": "人間または炎属性の味方の数×8%",
         "type": "クリティカルダメージアップ",
         "value": {
-          "rate": 4
+          "rate": 8
         },
         "effect_class": "buff",
         "target": "自身",
@@ -70289,7 +70691,7 @@
           }
         ],
         "duration": {
-          "ct": 10
+          "ct": 20
         },
         "notes": [
           {
@@ -70298,7 +70700,7 @@
             "label": "特性"
           }
         ],
-        "raw": "自身のクリティカル時のダメージ倍率を人間または炎属性の味方の数×4%加算(10CT) ※2つの条件を満たした場合でも効果は重複しない",
+        "raw": "自身のクリティカル時のダメージ倍率を人間または炎属性の味方の数×8%加算(20CT) ※2つの条件を満たした場合でも効果は重複しない",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -70346,7 +70748,7 @@
     "name": "ファーヴニル・ゴルトテュラン",
     "icon_id": 100,
     "cost_ex_gauge": 200,
-    "skill_detail": "敵全体に540％のダメージ/自身のクリティカル時のダメージ倍率を人間または炎属性の味方の数×4％加算（10CT） ※2つの条件を満たした場合でも効果は重複しない/さらに1バトル中、竜焔状態に移行する度にクリティカル時のダメージ倍率を20％ずつ増加する（1CT）（最大60％）/人間または炎属性の味方のノーツ6～6前方に移動/自身の行動CT20％（このスキルで攻撃がヒットした敵の数×4％減少）遅延（20CT）",
+    "skill_detail": "敵全体に540％のダメージ/自身のクリティカル時のダメージ倍率を人間または炎属性の味方の数×10％加算（20CT） ※2つの条件を満たした場合でも効果は重複しない/さらに1バトル中、竜焔状態に移行する度にクリティカル時のダメージ倍率を20％ずつ増加する（1CT）（最大60％）/人間または炎属性の味方のノーツ6～6前方に移動/自身の行動CT20％（このスキルで攻撃がヒットした敵の数×4％減少）遅延（20CT）",
     "effects": [
       {
         "display_value": "540%",
@@ -70375,11 +70777,11 @@
         "inherited_target": false
       },
       {
-        "display_value": "4%～20%",
-        "formula": "人間または炎属性の味方の数×4%",
+        "display_value": "10%～50%",
+        "formula": "人間または炎属性の味方の数×10%",
         "type": "クリティカルダメージアップ",
         "value": {
-          "rate": 4
+          "rate": 10
         },
         "effect_class": "buff",
         "target": "自身",
@@ -70407,7 +70809,7 @@
           }
         ],
         "duration": {
-          "ct": 10
+          "ct": 20
         },
         "notes": [
           {
@@ -70416,7 +70818,7 @@
             "label": "特性"
           }
         ],
-        "raw": "自身のクリティカル時のダメージ倍率を人間または炎属性の味方の数×4%加算(10CT) ※2つの条件を満たした場合でも効果は重複しない",
+        "raw": "自身のクリティカル時のダメージ倍率を人間または炎属性の味方の数×10%加算(20CT) ※2つの条件を満たした場合でも効果は重複しない",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -73234,7 +73636,7 @@
     "name": "スニーキングアルター",
     "icon_id": 300,
     "cost_ex_gauge": 100,
-    "skill_detail": "自身のATKを人間の味方の数×23％アップ（20CT）/さらに光属性の味方の数×23％アップ（20CT）/自身の行動終了後のノーツ戻り位置を前から2番目の味方と同じ位置にする（対象がいない場合、行動CT値を参照した位置に戻る）/自身の被ダメージ10％増加（30CT）/チャージ状態の時、自身にステルス状態を付与（40CT）",
+    "skill_detail": "自身のATKを人間の味方の数×23％アップ（20CT）/さらに光属性の味方の数×23％アップ（20CT）/自身の行動終了後のノーツ戻り位置を前から2番目の味方と同じ位置にする（対象がいない場合、行動CT値を参照した位置に戻る）/自身の被ダメージ10％増加（30CT）/自身がチャージ状態の時、自身にステルス状態を付与（40CT）",
     "effects": [
       {
         "display_value": "23%～115%",
@@ -73364,11 +73766,11 @@
           },
           {
             "type": "condition",
-            "text": "チャージ状態の時",
+            "text": "自身がチャージ状態の時",
             "label": "発動条件"
           }
         ],
-        "raw": "チャージ状態の時、自身にステルス状態を付与(40CT)",
+        "raw": "自身がチャージ状態の時、自身にステルス状態を付与(40CT)",
         "children": [],
         "tags": [],
         "inherited_target": false
@@ -73385,7 +73787,7 @@
     "name": "リアライズインパクト",
     "icon_id": 101,
     "cost_ex_gauge": 200,
-    "skill_detail": "敵単体に250％×10回のダメージ/自身を含む2体以上ユニゾン時、敵単体にユニゾン中の味方の数×10％被ダメージ増加（1CT）/自身の行動CT20％遅延（20CT）",
+    "skill_detail": "敵単体に250％×10回のダメージ/自身を含む2体以上ユニゾン時、敵単体にユニゾン中の味方の数×20％被ダメージ増加（1CT）/自身の行動CT20％遅延（20CT）",
     "effects": [
       {
         "display_value": "250%×10回",
@@ -73414,11 +73816,11 @@
         "inherited_target": false
       },
       {
-        "display_value": "10%～50%",
-        "formula": "ユニゾン中の味方の数×10%",
+        "display_value": "20%～100%",
+        "formula": "ユニゾン中の味方の数×20%",
         "type": "被ダメージアップ",
         "value": {
-          "rate": 10
+          "rate": 20
         },
         "effect_class": "debuff",
         "target": "敵単体",
@@ -73452,7 +73854,7 @@
             "label": "発動条件"
           }
         ],
-        "raw": "自身を含む2体以上ユニゾン時、敵単体にユニゾン中の味方の数×10%被ダメージ増加(1CT)",
+        "raw": "自身を含む2体以上ユニゾン時、敵単体にユニゾン中の味方の数×20%被ダメージ増加(1CT)",
         "children": [],
         "tags": [],
         "inherited_target": false

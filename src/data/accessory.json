@@ -2307,21 +2307,21 @@
       {
         "skill_type": "EX1",
         "skill_id": 10120011,
-        "text": "ATKがさらに34％アップ",
+        "text": "ATKがさらに75％アップ",
         "effects_text": [
-          "ATKがさらに34％アップ"
+          "ATKがさらに75％アップ"
         ],
         "effects": [
           {
             "type": "ATKアップを強化",
-            "display_value": "+34%",
+            "display_value": "+75%",
             "formula": "",
             "value": {},
             "effect_class": "accessory",
             "target": "",
             "duration": null,
             "notes": [],
-            "raw": "ATKがさらに34%アップ",
+            "raw": "ATKがさらに75%アップ",
             "children": [],
             "tags": []
           }
@@ -2365,8 +2365,8 @@
         ]
       }
     ],
-    "ability_raw": "EX1「上月神闘流――偃月」のATKがさらに34％アップ/\nEX2「上月神闘流奥義――朔夜」のダメージ138％アップ/スタンゲージがさらに1減少",
-    "ability_full": "EX1「上月神闘流――偃月」のATKがさらに34％アップ/\nEX2「上月神闘流奥義――朔夜」のダメージ138％アップ/スタンゲージがさらに1減少",
+    "ability_raw": "EX1「上月神闘流――偃月」のATKがさらに75％アップ/\nEX2「上月神闘流奥義――朔夜」のダメージ138％アップ/スタンゲージがさらに1減少",
+    "ability_full": "EX1「上月神闘流――偃月」のATKがさらに75％アップ/\nEX2「上月神闘流奥義――朔夜」のダメージ138％アップ/スタンゲージがさらに1減少",
     "phase_status": {
       "phase": 7,
       "limit_break_count": 4,
@@ -2378,21 +2378,21 @@
       {
         "skill_type": "EX1",
         "skill_id": 10120011,
-        "text": "ATKがさらに34％アップ",
+        "text": "ATKがさらに75％アップ",
         "effects_text": [
-          "ATKがさらに34％アップ"
+          "ATKがさらに75％アップ"
         ],
         "effects": [
           {
             "type": "ATKアップを強化",
-            "display_value": "+34%",
+            "display_value": "+75%",
             "formula": "",
             "value": {},
             "effect_class": "accessory",
             "target": "",
             "duration": null,
             "notes": [],
-            "raw": "ATKがさらに34%アップ",
+            "raw": "ATKがさらに75%アップ",
             "children": [],
             "tags": []
           }
@@ -9200,10 +9200,11 @@
       {
         "skill_type": "EX2",
         "skill_id": 10540012,
-        "text": "ダメージ166％アップ/攻撃回数1回増加",
+        "text": "ダメージ166％アップ/攻撃回数1回増加/攻撃タイプ斬撃の味方のATKの上昇値が150％アップ",
         "effects_text": [
           "ダメージ166％アップ",
-          "攻撃回数1回増加"
+          "攻撃回数1回増加",
+          "攻撃タイプ斬撃の味方のATKの上昇値が150％アップ"
         ],
         "effects": [
           {
@@ -9233,12 +9234,25 @@
             "raw": "攻撃回数1回増加",
             "children": [],
             "tags": []
+          },
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+150%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "攻撃タイプ斬撃の味方",
+            "duration": null,
+            "notes": [],
+            "raw": "攻撃タイプ斬撃の味方のATKの上昇値が150%アップ",
+            "children": [],
+            "tags": []
           }
         ]
       }
     ],
-    "ability_raw": "EX1「ブリッツシュナイデン」のダメージ144％アップ/\nEX2「ケーニッヒオータイル」のダメージ166％アップ/攻撃回数1回増加",
-    "ability_full": "EX1「ブリッツシュナイデン」のダメージ144％アップ/\nEX2「ケーニッヒオータイル」のダメージ166％アップ/攻撃回数1回増加",
+    "ability_raw": "EX1「ブリッツシュナイデン」のダメージ144％アップ/\nEX2「ケーニッヒオータイル」のダメージ166％アップ/攻撃回数1回増加/攻撃タイプ斬撃の味方のATKの上昇値が150％アップ",
+    "ability_full": "EX1「ブリッツシュナイデン」のダメージ144％アップ/\nEX2「ケーニッヒオータイル」のダメージ166％アップ/攻撃回数1回増加/攻撃タイプ斬撃の味方のATKの上昇値が150％アップ",
     "phase_status": {
       "phase": 7,
       "limit_break_count": 4,
@@ -9273,10 +9287,11 @@
       {
         "skill_type": "EX2",
         "skill_id": 10540012,
-        "text": "ダメージ166％アップ/攻撃回数1回増加",
+        "text": "ダメージ166％アップ/攻撃回数1回増加/攻撃タイプ斬撃の味方のATKの上昇値が150％アップ",
         "effects_text": [
           "ダメージ166％アップ",
-          "攻撃回数1回増加"
+          "攻撃回数1回増加",
+          "攻撃タイプ斬撃の味方のATKの上昇値が150％アップ"
         ],
         "effects": [
           {
@@ -9304,6 +9319,19 @@
             "duration": null,
             "notes": [],
             "raw": "攻撃回数1回増加",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+150%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "攻撃タイプ斬撃の味方",
+            "duration": null,
+            "notes": [],
+            "raw": "攻撃タイプ斬撃の味方のATKの上昇値が150%アップ",
             "children": [],
             "tags": []
           }
@@ -10201,22 +10229,22 @@
       {
         "skill_type": "EX1",
         "skill_id": 10600011,
-        "text": "HP回復を雷属性の味方の数×6.7％増加/行動CT短縮をさらに25％短縮",
+        "text": "HP回復を雷属性の味方の数×8％増加/行動CT短縮をさらに25％短縮",
         "effects_text": [
-          "HP回復を雷属性の味方の数×6.7％増加",
+          "HP回復を雷属性の味方の数×8％増加",
           "行動CT短縮をさらに25％短縮"
         ],
         "effects": [
           {
             "type": "HP回復を強化",
-            "display_value": "+6.7%～33.5%",
-            "formula": "雷属性の味方の数×6.7%",
+            "display_value": "+8%～40%",
+            "formula": "雷属性の味方の数×8%",
             "value": {},
             "effect_class": "accessory",
             "target": "",
             "duration": null,
             "notes": [],
-            "raw": "HP回復を雷属性の味方の数×6.7%増加",
+            "raw": "HP回復を雷属性の味方の数×8%増加",
             "children": [],
             "tags": []
           },
@@ -10238,29 +10266,29 @@
       {
         "skill_type": "EX2",
         "skill_id": 10600012,
-        "text": "ATKの上昇値がさらに雷属性×20％アップ",
+        "text": "ATKの上昇値がさらに雷属性の味方の数×20％アップ",
         "effects_text": [
-          "ATKの上昇値がさらに雷属性×20％アップ"
+          "ATKの上昇値がさらに雷属性の味方の数×20％アップ"
         ],
         "effects": [
           {
             "type": "ATKアップを強化",
             "display_value": "+20%～100%",
-            "formula": "雷属性×20%",
+            "formula": "雷属性の味方の数×20%",
             "value": {},
             "effect_class": "accessory",
             "target": "",
             "duration": null,
             "notes": [],
-            "raw": "ATKの上昇値がさらに雷属性×20%アップ",
+            "raw": "ATKの上昇値がさらに雷属性の味方の数×20%アップ",
             "children": [],
             "tags": []
           }
         ]
       }
     ],
-    "ability_raw": "EX1「ヒーリングソング」のHP回復を雷属性の味方の数×6.7％増加/行動CT短縮をさらに25％短縮/\nEX2「インスパイアボイス」のATKの上昇値がさらに雷属性×20％アップ",
-    "ability_full": "EX1「ヒーリングソング」のHP回復を雷属性の味方の数×6.7％増加/行動CT短縮をさらに25％短縮/\nEX2「インスパイアボイス」のATKの上昇値がさらに雷属性×20％アップ",
+    "ability_raw": "EX1「ヒーリングソング」のHP回復を雷属性の味方の数×8％増加/行動CT短縮をさらに25％短縮/\nEX2「インスパイアボイス」のATKの上昇値がさらに雷属性の味方の数×20％アップ",
+    "ability_full": "EX1「ヒーリングソング」のHP回復を雷属性の味方の数×8％増加/行動CT短縮をさらに25％短縮/\nEX2「インスパイアボイス」のATKの上昇値がさらに雷属性の味方の数×20％アップ",
     "phase_status": {
       "phase": 7,
       "limit_break_count": 4,
@@ -10272,22 +10300,22 @@
       {
         "skill_type": "EX1",
         "skill_id": 10600011,
-        "text": "HP回復を雷属性の味方の数×6.7％増加/行動CT短縮をさらに25％短縮",
+        "text": "HP回復を雷属性の味方の数×8％増加/行動CT短縮をさらに25％短縮",
         "effects_text": [
-          "HP回復を雷属性の味方の数×6.7％増加",
+          "HP回復を雷属性の味方の数×8％増加",
           "行動CT短縮をさらに25％短縮"
         ],
         "effects": [
           {
             "type": "HP回復を強化",
-            "display_value": "+6.7%～33.5%",
-            "formula": "雷属性の味方の数×6.7%",
+            "display_value": "+8%～40%",
+            "formula": "雷属性の味方の数×8%",
             "value": {},
             "effect_class": "accessory",
             "target": "",
             "duration": null,
             "notes": [],
-            "raw": "HP回復を雷属性の味方の数×6.7%増加",
+            "raw": "HP回復を雷属性の味方の数×8%増加",
             "children": [],
             "tags": []
           },
@@ -10309,21 +10337,21 @@
       {
         "skill_type": "EX2",
         "skill_id": 10600012,
-        "text": "ATKの上昇値がさらに雷属性×20％アップ",
+        "text": "ATKの上昇値がさらに雷属性の味方の数×20％アップ",
         "effects_text": [
-          "ATKの上昇値がさらに雷属性×20％アップ"
+          "ATKの上昇値がさらに雷属性の味方の数×20％アップ"
         ],
         "effects": [
           {
             "type": "ATKアップを強化",
             "display_value": "+20%～100%",
-            "formula": "雷属性×20%",
+            "formula": "雷属性の味方の数×20%",
             "value": {},
             "effect_class": "accessory",
             "target": "",
             "duration": null,
             "notes": [],
-            "raw": "ATKの上昇値がさらに雷属性×20%アップ",
+            "raw": "ATKの上昇値がさらに雷属性の味方の数×20%アップ",
             "children": [],
             "tags": []
           }
@@ -11798,14 +11826,14 @@
       {
         "skill_type": "EX2",
         "skill_id": 10020022,
-        "text": "ダメージ100％アップ（ノーツが10以下の相手の場合のダメージ151％アップ）",
+        "text": "ダメージ150％アップ（ノーツが10以下の相手の場合のダメージ225％アップ）",
         "effects_text": [
-          "ダメージ100％アップ（ノーツが10以下の相手の場合のダメージ151％アップ）"
+          "ダメージ150％アップ（ノーツが10以下の相手の場合のダメージ225％アップ）"
         ],
         "effects": [
           {
             "type": "ダメージを強化",
-            "display_value": "+100%",
+            "display_value": "+150%",
             "formula": "",
             "value": {},
             "effect_class": "accessory",
@@ -11814,19 +11842,19 @@
             "notes": [
               {
                 "type": "boost",
-                "text": "ノーツが10以下の相手の場合の151%",
+                "text": "ノーツが10以下の相手の場合の225%",
                 "label": "強化"
               }
             ],
-            "raw": "ダメージ100%アップ(ノーツが10以下の相手の場合のダメージ151%アップ)",
+            "raw": "ダメージ150%アップ(ノーツが10以下の相手の場合のダメージ225%アップ)",
             "children": [],
             "tags": []
           }
         ]
       }
     ],
-    "ability_raw": "EX1「ナイトレイドハグ」のダメージ47％アップ/\nEX2「シャドウストローク」のダメージ100％アップ（ノーツが10以下の相手の場合のダメージ151％アップ）",
-    "ability_full": "EX1「ナイトレイドハグ」のダメージ47％アップ/\nEX2「シャドウストローク」のダメージ100％アップ（ノーツが10以下の相手の場合のダメージ151％アップ）",
+    "ability_raw": "EX1「ナイトレイドハグ」のダメージ47％アップ/\nEX2「シャドウストローク」のダメージ150％アップ（ノーツが10以下の相手の場合のダメージ225％アップ）",
+    "ability_full": "EX1「ナイトレイドハグ」のダメージ47％アップ/\nEX2「シャドウストローク」のダメージ150％アップ（ノーツが10以下の相手の場合のダメージ225％アップ）",
     "phase_status": {
       "phase": 7,
       "limit_break_count": 4,
@@ -11861,14 +11889,14 @@
       {
         "skill_type": "EX2",
         "skill_id": 10020022,
-        "text": "ダメージ100％アップ（ノーツが10以下の相手の場合のダメージ151％アップ）",
+        "text": "ダメージ150％アップ（ノーツが10以下の相手の場合のダメージ225％アップ）",
         "effects_text": [
-          "ダメージ100％アップ（ノーツが10以下の相手の場合のダメージ151％アップ）"
+          "ダメージ150％アップ（ノーツが10以下の相手の場合のダメージ225％アップ）"
         ],
         "effects": [
           {
             "type": "ダメージを強化",
-            "display_value": "+100%",
+            "display_value": "+150%",
             "formula": "",
             "value": {},
             "effect_class": "accessory",
@@ -11877,11 +11905,11 @@
             "notes": [
               {
                 "type": "boost",
-                "text": "ノーツが10以下の相手の場合の151%",
+                "text": "ノーツが10以下の相手の場合の225%",
                 "label": "強化"
               }
             ],
-            "raw": "ダメージ100%アップ(ノーツが10以下の相手の場合のダメージ151%アップ)",
+            "raw": "ダメージ150%アップ(ノーツが10以下の相手の場合のダメージ225%アップ)",
             "children": [],
             "tags": []
           }
@@ -12492,9 +12520,10 @@
       {
         "skill_type": "EX2",
         "skill_id": 10080022,
-        "text": "ATKがさらに109％アップ",
+        "text": "闇属性の味方のATK上昇値が109％アップ/さらに闇属性の味方のATKの上昇値が闇属性の味方の数×15％アップ",
         "effects_text": [
-          "ATKがさらに109％アップ"
+          "闇属性の味方のATK上昇値が109％アップ",
+          "さらに闇属性の味方のATKの上昇値が闇属性の味方の数×15％アップ"
         ],
         "effects": [
           {
@@ -12503,18 +12532,31 @@
             "formula": "",
             "value": {},
             "effect_class": "accessory",
-            "target": "",
+            "target": "闇属性の味方",
             "duration": null,
             "notes": [],
-            "raw": "ATKがさらに109%アップ",
+            "raw": "闇属性の味方のATK上昇値が109%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+15%～75%",
+            "formula": "闇属性の味方の数×15%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "闇属性の味方",
+            "duration": null,
+            "notes": [],
+            "raw": "さらに闇属性の味方のATKの上昇値が闇属性の味方の数×15%アップ",
             "children": [],
             "tags": []
           }
         ]
       }
     ],
-    "ability_raw": "EX1「バミューダデルタ」の重さアップの効果時間が20CT増加/\nEX2「サブマリンガンマ」のATKがさらに109％アップ",
-    "ability_full": "EX1「バミューダデルタ」の重さアップの効果時間が20CT増加/\nEX2「サブマリンガンマ」のATKがさらに109％アップ",
+    "ability_raw": "EX1「バミューダデルタ」の重さアップの効果時間が20CT増加/\nEX2「サブマリンガンマ」の闇属性の味方のATK上昇値が109％アップ/さらに闇属性の味方のATKの上昇値が闇属性の味方の数×15％アップ",
+    "ability_full": "EX1「バミューダデルタ」の重さアップの効果時間が20CT増加/\nEX2「サブマリンガンマ」の闇属性の味方のATK上昇値が109％アップ/さらに闇属性の味方のATKの上昇値が闇属性の味方の数×15％アップ",
     "phase_status": {
       "phase": 7,
       "limit_break_count": 4,
@@ -12551,9 +12593,10 @@
       {
         "skill_type": "EX2",
         "skill_id": 10080022,
-        "text": "ATKがさらに109％アップ",
+        "text": "闇属性の味方のATK上昇値が109％アップ/さらに闇属性の味方のATKの上昇値が闇属性の味方の数×15％アップ",
         "effects_text": [
-          "ATKがさらに109％アップ"
+          "闇属性の味方のATK上昇値が109％アップ",
+          "さらに闇属性の味方のATKの上昇値が闇属性の味方の数×15％アップ"
         ],
         "effects": [
           {
@@ -12562,10 +12605,23 @@
             "formula": "",
             "value": {},
             "effect_class": "accessory",
-            "target": "",
+            "target": "闇属性の味方",
             "duration": null,
             "notes": [],
-            "raw": "ATKがさらに109%アップ",
+            "raw": "闇属性の味方のATK上昇値が109%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+15%～75%",
+            "formula": "闇属性の味方の数×15%",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "闇属性の味方",
+            "duration": null,
+            "notes": [],
+            "raw": "さらに闇属性の味方のATKの上昇値が闇属性の味方の数×15%アップ",
             "children": [],
             "tags": []
           }
@@ -33008,29 +33064,6 @@
       {
         "skill_type": "EX2",
         "skill_id": 10430022,
-        "text": "ダメージ15％アップ",
-        "effects_text": [
-          "ダメージ15％アップ"
-        ],
-        "effects": [
-          {
-            "type": "ダメージを強化",
-            "display_value": "+15%",
-            "formula": "",
-            "value": {},
-            "effect_class": "accessory",
-            "target": "",
-            "duration": null,
-            "notes": [],
-            "raw": "ダメージ15%アップ",
-            "children": [],
-            "tags": []
-          }
-        ]
-      },
-      {
-        "skill_type": "EX2+",
-        "skill_id": "10430022_plus",
         "text": "ダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が100％アップ",
         "effects_text": [
           "ダメージ15％アップ",
@@ -33064,10 +33097,47 @@
             "tags": []
           }
         ]
+      },
+      {
+        "skill_type": "EX2+",
+        "skill_id": "10430022_plus",
+        "text": "ダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が150％アップ",
+        "effects_text": [
+          "ダメージ15％アップ",
+          "攻撃タイプ魔法の味方のATKの上昇値が150％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+15%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ダメージ15%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+150%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "攻撃タイプ魔法の味方",
+            "duration": null,
+            "notes": [],
+            "raw": "攻撃タイプ魔法の味方のATKの上昇値が150%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
       }
     ],
-    "ability_raw": "EX1「ラッキースターレイン」のダメージ25％アップ/攻撃回数1回増加/\nEX2「フォルトゥナフィーバー」のダメージ15％アップ/\nEX2+「ジャックポットノヴァ」のダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が100％アップ",
-    "ability_full": "EX1「ラッキースターレイン」のダメージ25％アップ/攻撃回数1回増加/\nEX2「フォルトゥナフィーバー」のダメージ15％アップ/\nEX2+「ジャックポットノヴァ」のダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が100％アップ",
+    "ability_raw": "EX1「ラッキースターレイン」のダメージ25％アップ/攻撃回数1回増加/\nEX2「フォルトゥナフィーバー」のダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が100％アップ/\nEX2+「ジャックポットノヴァ」のダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が150％アップ",
+    "ability_full": "EX1「ラッキースターレイン」のダメージ25％アップ/攻撃回数1回増加/\nEX2「フォルトゥナフィーバー」のダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が100％アップ/\nEX2+「ジャックポットノヴァ」のダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が150％アップ",
     "phase_status": {
       "phase": 7,
       "limit_break_count": 4,
@@ -33118,29 +33188,6 @@
       {
         "skill_type": "EX2",
         "skill_id": 10430022,
-        "text": "ダメージ15％アップ",
-        "effects_text": [
-          "ダメージ15％アップ"
-        ],
-        "effects": [
-          {
-            "type": "ダメージを強化",
-            "display_value": "+15%",
-            "formula": "",
-            "value": {},
-            "effect_class": "accessory",
-            "target": "",
-            "duration": null,
-            "notes": [],
-            "raw": "ダメージ15%アップ",
-            "children": [],
-            "tags": []
-          }
-        ]
-      },
-      {
-        "skill_type": "EX2+",
-        "skill_id": "10430022_plus",
         "text": "ダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が100％アップ",
         "effects_text": [
           "ダメージ15％アップ",
@@ -33170,6 +33217,43 @@
             "duration": null,
             "notes": [],
             "raw": "攻撃タイプ魔法の味方のATKの上昇値が100%アップ",
+            "children": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "skill_type": "EX2+",
+        "skill_id": "10430022_plus",
+        "text": "ダメージ15％アップ/攻撃タイプ魔法の味方のATKの上昇値が150％アップ",
+        "effects_text": [
+          "ダメージ15％アップ",
+          "攻撃タイプ魔法の味方のATKの上昇値が150％アップ"
+        ],
+        "effects": [
+          {
+            "type": "ダメージを強化",
+            "display_value": "+15%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "",
+            "duration": null,
+            "notes": [],
+            "raw": "ダメージ15%アップ",
+            "children": [],
+            "tags": []
+          },
+          {
+            "type": "ATKアップを強化",
+            "display_value": "+150%",
+            "formula": "",
+            "value": {},
+            "effect_class": "accessory",
+            "target": "攻撃タイプ魔法の味方",
+            "duration": null,
+            "notes": [],
+            "raw": "攻撃タイプ魔法の味方のATKの上昇値が150%アップ",
             "children": [],
             "tags": []
           }
