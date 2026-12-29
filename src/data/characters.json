@@ -203,6 +203,11 @@
         "id": 3,
         "label": "魔族",
         "icon": "race_3.png"
+      },
+      {
+        "id": 1,
+        "label": "人間",
+        "icon": "race_1.png"
       }
     ],
     "affiliations": [
@@ -563,6 +568,11 @@
         "id": 2,
         "label": "神族",
         "icon": "race_4.png"
+      },
+      {
+        "id": 1,
+        "label": "人間",
+        "icon": "race_1.png"
       }
     ],
     "affiliations": [
@@ -6021,7 +6031,7 @@
     "unit_illust_id": 1048003,
     "is_awake_unit": 0,
     "character_name": "マハムート《超竜》",
-    "character_name_kana": "まはむーと",
+    "character_name_kana": "マハムート",
     "unit_name": "畏怖たる寵妃",
     "rarity": 3,
     "attr_type": {
@@ -6055,7 +6065,7 @@
         "icon": "icon_equipment_01_01.png"
       }
     ],
-    "specific_gauge_data": null
+    "specific_gauge_data": []
   },
   {
     "unit_id": 1048004,
@@ -6153,7 +6163,7 @@
     "unit_illust_id": 1049002,
     "is_awake_unit": 0,
     "character_name": "紅明",
-    "character_name_kana": "こうめい",
+    "character_name_kana": "コウメイ",
     "unit_name": "元祖・三太九郎",
     "rarity": 2,
     "attr_type": {
@@ -6187,7 +6197,7 @@
         "icon": "icon_equipment_01_03.png"
       }
     ],
-    "specific_gauge_data": null
+    "specific_gauge_data": []
   },
   {
     "unit_id": 1049003,
@@ -6585,7 +6595,7 @@
     "unit_illust_id": 1054002,
     "is_awake_unit": 0,
     "character_name": "ユーリス",
-    "character_name_kana": "ゆーりす",
+    "character_name_kana": "ユーリス",
     "unit_name": "カードプリンス",
     "rarity": 2,
     "attr_type": {
@@ -6619,7 +6629,7 @@
         "icon": "icon_equipment_01_02.png"
       }
     ],
-    "specific_gauge_data": null
+    "specific_gauge_data": []
   },
   {
     "unit_id": 1055001,
@@ -7863,7 +7873,7 @@
     "unit_illust_id": 1067001,
     "is_awake_unit": 0,
     "character_name": "聖沙",
-    "character_name_kana": "みさ",
+    "character_name_kana": "ミサ",
     "unit_name": "嵐を翔る射手",
     "rarity": 3,
     "attr_type": {
@@ -7897,7 +7907,7 @@
         "icon": "icon_equipment_01_01.png"
       }
     ],
-    "specific_gauge_data": null
+    "specific_gauge_data": []
   },
   {
     "unit_id": 1067002,
@@ -7953,7 +7963,7 @@
     "unit_illust_id": 1068001,
     "is_awake_unit": 0,
     "character_name": "リア",
-    "character_name_kana": "りあ",
+    "character_name_kana": "リア",
     "unit_name": "騎士皇女",
     "rarity": 3,
     "attr_type": {
@@ -7987,7 +7997,7 @@
         "icon": "icon_equipment_01_02.png"
       }
     ],
-    "specific_gauge_data": null
+    "specific_gauge_data": []
   },
   {
     "unit_id": 1068002,
@@ -8604,7 +8614,7 @@
     "unit_illust_id": 1076001,
     "is_awake_unit": 0,
     "character_name": "モナカ",
-    "character_name_kana": "もなか",
+    "character_name_kana": "モナカ",
     "unit_name": "清澄の雛騎士",
     "rarity": 2,
     "attr_type": {
@@ -8638,7 +8648,7 @@
         "icon": "icon_equipment_01_02.png"
       }
     ],
-    "specific_gauge_data": null
+    "specific_gauge_data": []
   },
   {
     "unit_id": 1077001,
@@ -10897,7 +10907,7 @@
     "unit_illust_id": 1106001,
     "is_awake_unit": 0,
     "character_name": "ナナカ",
-    "character_name_kana": "ななか",
+    "character_name_kana": "ナナカ",
     "unit_name": "ソードマスター",
     "rarity": 3,
     "attr_type": {
@@ -10938,8 +10948,10 @@
     ],
     "specific_gauge_data": {
       "specific_name": "烈火状態",
-      "specific_detail": "◆通常状態\n通常状態中、味方のラッシュ数が10ごとに烈火ゲージが「1」溜まる。\n烈火ゲージが「3」溜まると「烈火状態」に移行する。\n\n◆烈火状態\n烈火状態中、自身のATK100％アップ【解除不可】/クリティカル30％加算【解除不可】\n烈火状態中、「EXスキル2」が「EXスキル2+」に変化する。\nEX2+を使用すると、烈火状態が解除され、「通常状態」に戻る。",
-      "icon_id": 10
+      "specific_detail": "◆通常状態\n通常状態中、味方のラッシュ数が10ごとに烈火ゲージが「1」溜まる。\n烈火ゲージが「3」溜まると「烈火状態」に移行する。\n\n◆烈火状態\n烈火状態中、自身のATK100％アップ【解除不可】/クリティカル30％加算【解除不可】\n烈火状態中、「EXスキル2」が「EXスキル2+」に変化する。\nEXスキル2+を使用すると烈火状態が解除され、「通常状態」に戻る。",
+      "icon_id": 10,
+      "is_unlock": 1,
+      "is_strengthen": 0
     }
   },
   {
@@ -10948,7 +10960,7 @@
     "unit_illust_id": 1107001,
     "is_awake_unit": 0,
     "character_name": "ロロット",
-    "character_name_kana": "ろろっと",
+    "character_name_kana": "ロロット",
     "unit_name": "碧水のミューズ",
     "rarity": 3,
     "attr_type": {
@@ -10984,8 +10996,10 @@
     ],
     "specific_gauge_data": {
       "specific_name": "碧水状態",
-      "specific_detail": "◆通常状態\n通常状態中、自身の行動終了後、碧水ゲージが「1」溜まる。\n碧水ゲージが「3」溜まると「碧水状態」に移行する。\n\n◆碧水状態\n碧水状態に移行直後、味方に1回の攻撃を無効化するバリアを張る（10CT）【バフ解除無効】/HPを1CT経過ごとに神族または水属性の味方の数x1％回復（10CT）※2つの条件を満たした場合でも効果は重複しない。回復効果は重複せず、上書きされる\nEXスキル2+を使用すると碧水状態が解除され、「通常状態」に戻る。",
-      "icon_id": 11
+      "specific_detail": "◆通常状態\n通常状態中、自身の行動終了後、碧水ゲージが「1」溜まる。\n碧水ゲージが「3」溜まると「碧水状態」に移行する。\n\n◆碧水状態\n碧水状態に移行直後、味方に1回の攻撃を無効化するバリアを張る（10CT）【バフ解除無効】/HPを1CT経過ごとに神族または水属性の味方の数x1%回復（10CT）※2つの条件を満たした場合でも効果は重複しない。回復効果は重複せず、上書きされる\n碧水状態中、「EXスキル2」が「EXスキル2+」に変化する。\nEXスキル2+を使用すると碧水状態が解除され、「通常状態」に戻る。",
+      "icon_id": 11,
+      "is_unlock": 1,
+      "is_strengthen": 0
     }
   },
   {
@@ -10994,7 +11008,7 @@
     "unit_illust_id": 1109001,
     "is_awake_unit": 0,
     "character_name": "アルテ",
-    "character_name_kana": "あるて",
+    "character_name_kana": "アルテ",
     "unit_name": "天才美少女藝術家",
     "rarity": 3,
     "attr_type": {
@@ -11031,7 +11045,9 @@
     "specific_gauge_data": {
       "specific_name": "薔薇色状態",
       "specific_detail": "◆通常状態\n通常状態中、自身の行動終了後、薔薇色ゲージが「1」溜まる。\n薔薇色ゲージが「3」溜まると「薔薇色状態」に移行する。\n\n◆薔薇色状態\n薔薇色状態中、自身のATKを人間または光属性の味方の数×30％アップ【解除不可】\n薔薇色状態中、「EXスキル2」が「EXスキル2+」に変化する。\n自身が通常攻撃を行った行動終了後、薔薇色ゲージが「1」減少する。\n薔薇色ゲージが「0」になる、または、EXスキル2+を使用すると薔薇色状態が解除され、「通常状態」に戻る。",
-      "icon_id": 13
+      "icon_id": 13,
+      "is_unlock": 1,
+      "is_strengthen": 0
     }
   },
   {
@@ -11040,7 +11056,7 @@
     "unit_illust_id": 1110001,
     "is_awake_unit": 0,
     "character_name": "プトラ",
-    "character_name_kana": "ぷとら",
+    "character_name_kana": "フトラ",
     "unit_name": "蒼海の国の元気娘",
     "rarity": 3,
     "attr_type": {
@@ -11077,7 +11093,9 @@
     "specific_gauge_data": {
       "specific_name": "元気溌剌状態",
       "specific_detail": "◆通常状態\n通常状態中、自身の行動終了後、元気溌剌ゲージが「1」溜まる。\n元気溌剌ゲージが「3」溜まると「元気溌剌状態」に移行する。\n\n◆元気溌剌状態\n元気溌剌状態中、自身のATK100％アップ【解除不可】/行動CT20％短縮【解除不可】\n元気溌剌状態中、「EXスキル2」が「EXスキル2+」に変化する。\n自身が通常攻撃を行った行動終了後、元気溌剌ゲージが「1」減少する。\n元気溌剌ゲージが「0」になる、または、EXスキル2+を使用すると元気溌剌状態が解除され、「通常状態」に戻る。",
-      "icon_id": 14
+      "icon_id": 14,
+      "is_unlock": 1,
+      "is_strengthen": 0
     }
   },
   {
@@ -13312,6 +13330,11 @@
         "id": 1,
         "label": "人間",
         "icon": "race_1.png"
+      },
+      {
+        "id": 3,
+        "label": "魔族",
+        "icon": "race_3.png"
       }
     ],
     "affiliations": [
