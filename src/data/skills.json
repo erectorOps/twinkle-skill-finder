@@ -4664,6 +4664,786 @@
     ]
   },
   {
+    "unit_id": 1003006,
+    "game_unit_id": 1003006,
+    "unit_illust_id": 1003006,
+    "is_awake_unit": 0,
+    "skill_id": 10030061,
+    "skill_type": "EX1",
+    "name": "ホーリーナイトスター",
+    "icon_id": 101,
+    "cost_ex_gauge": 100,
+    "skill_detail": "敵単体に100％×5回のダメージ/神族または雷属性の味方のATKを神族または雷属性の味方の数×40％アップ（30CT）/ノーツを7～7前方に移動 ※2つの条件を満たした場合でも効果は重複しない/自身を含む味方と3体以上ユニゾン時、自身のEX消費量を20減少（次ターン以降EXスキル1回発動まで）",
+    "effects": [
+      {
+        "display_value": "100%×5回",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 100,
+          "hit": 5
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に100%×5回のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "40%～200%",
+        "formula": "神族または雷属性の味方の数×40%",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 40
+        },
+        "effect_class": "buff",
+        "target": "神族または雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 2
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 3
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "神族または雷属性の味方のATKを神族または雷属性の味方の数×40%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "7",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 7,
+          "max": 7
+        },
+        "effect_class": "note",
+        "target": "神族または雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "ノーツを7～7前方に移動 ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "20",
+        "formula": "",
+        "type": "EX消費量減少",
+        "value": {
+          "amount": 20
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む味方と3体以上ユニゾン時",
+            "label": "発動条件"
+          },
+          {
+            "type": "expire",
+            "text": "次ターン以降EXスキル1回発動まで",
+            "label": "回数"
+          }
+        ],
+        "raw": "自身を含む味方と3体以上ユニゾン時、自身のEX消費量を20減少(次ターン以降EXスキル1回発動まで)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1003006,
+    "game_unit_id": 1003006,
+    "unit_illust_id": 1003006,
+    "is_awake_unit": 0,
+    "skill_id": 10030062,
+    "skill_type": "EX2",
+    "name": "メリーギフテッドアロー",
+    "icon_id": 100,
+    "cost_ex_gauge": 200,
+    "skill_detail": "敵単体に500％のダメージ/被ダメージを神族または雷属性の味方の数×12％増加（20CT） ※2つの条件を満たした場合でも効果は重複しない/神族または雷属性の味方のATKを神族または雷属性の味方の数×60％アップ（30CT）/ノーツを7～7前方に移動 ※2つの条件を満たした場合でも効果は重複しない/聖鐘LVに応じて以下の効果を適用する\n・LV1以上：さらに味方全体のATKを300％アップ（30CT）\n・LV5以上：さらに敵単体の被ダメージを20％増加（20CT）\n・LV9以上：さらに敵単体の被ダメージを20％増加（20CT）\n・LV12以上：自身のEX消費量30減少（次ターン以降EXスキル1回発動まで）",
+    "effects": [
+      {
+        "display_value": "500%",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 500,
+          "hit": 1
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に500%のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "12%～60%",
+        "formula": "神族または雷属性の味方の数×12%",
+        "type": "被ダメージアップ",
+        "value": {
+          "rate": 12
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 2
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 3
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "被ダメージを神族または雷属性の味方の数×12%増加(20CT) ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "60%～300%",
+        "formula": "神族または雷属性の味方の数×60%",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 60
+        },
+        "effect_class": "buff",
+        "target": "神族または雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 2
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 3
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "神族または雷属性の味方のATKを神族または雷属性の味方の数×60%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "7",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 7,
+          "max": 7
+        },
+        "effect_class": "note",
+        "target": "神族または雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "ノーツを7～7前方に移動 ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "300%",
+        "formula": "",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 300
+        },
+        "effect_class": "buff",
+        "target": "味方全体",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV1以上の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "聖鐘LV1以上の時、さらに味方全体のATKを300%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "20%",
+        "formula": "",
+        "type": "被ダメージアップ",
+        "value": {
+          "rate": 20
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV5以上の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "聖鐘LV5以上の時、さらに敵単体の被ダメージを20%増加(20CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "20%",
+        "formula": "",
+        "type": "被ダメージアップ",
+        "value": {
+          "rate": 20
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV9以上の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "聖鐘LV9以上の時、さらに敵単体の被ダメージを20%増加(20CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "30",
+        "formula": "",
+        "type": "EX消費量減少",
+        "value": {
+          "amount": 30
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV12以上の時",
+            "label": "発動条件"
+          },
+          {
+            "type": "expire",
+            "text": "次ターン以降EXスキル1回発動まで",
+            "label": "回数"
+          }
+        ],
+        "raw": "聖鐘LV12以上の時、自身のEX消費量30減少(次ターン以降EXスキル1回発動まで)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1003006,
+    "game_unit_id": 1003006,
+    "unit_illust_id": 1003006,
+    "is_awake_unit": 0,
+    "skill_id": "10030062_plus",
+    "skill_type": "EX2+",
+    "name": "ヴィーナスジュワユーズ",
+    "icon_id": 100,
+    "cost_ex_gauge": 200,
+    "skill_detail": "敵単体に2000％のダメージ/被ダメージを神族または雷属性の味方の数×12％増加（20CT） ※2つの条件を満たした場合でも効果は重複しない/神族または雷属性の味方のATKを神族または雷属性の味方の数×60％アップ（30CT）/ノーツを10～10前方に移動 ※2つの条件を満たした場合でも効果は重複しない/聖鐘LVに応じて以下の効果を適用する\n・LV1以上：さらに味方全体のATKを300％アップ（30CT）\n・LV5以上：さらに敵単体の被ダメージを20％増加（20CT）\n・LV9以上：さらに敵単体の被ダメージを20％増加（20CT）\n・LV12以上：自身のEX消費量30減少（次ターン以降EXスキル1回発動まで）\n・LV15：敵単体へのダメージを2800％に強化",
+    "effects": [
+      {
+        "display_value": "2000%",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 2000,
+          "hit": 1
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に2000%のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "12%～60%",
+        "formula": "神族または雷属性の味方の数×12%",
+        "type": "被ダメージアップ",
+        "value": {
+          "rate": 12
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 2
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 3
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "被ダメージを神族または雷属性の味方の数×12%増加(20CT) ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "60%～300%",
+        "formula": "神族または雷属性の味方の数×60%",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 60
+        },
+        "effect_class": "buff",
+        "target": "神族または雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 2
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 3
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "神族または雷属性の味方のATKを神族または雷属性の味方の数×60%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "10",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 10,
+          "max": 10
+        },
+        "effect_class": "note",
+        "target": "神族または雷属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 3
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "ノーツを10～10前方に移動 ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "300%",
+        "formula": "",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 300
+        },
+        "effect_class": "buff",
+        "target": "味方全体",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV1以上の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "聖鐘LV1以上の時、さらに味方全体のATKを300%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "20%",
+        "formula": "",
+        "type": "被ダメージアップ",
+        "value": {
+          "rate": 20
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV5以上の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "聖鐘LV5以上の時、さらに敵単体の被ダメージを20%増加(20CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "20%",
+        "formula": "",
+        "type": "被ダメージアップ",
+        "value": {
+          "rate": 20
+        },
+        "effect_class": "debuff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 20
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV9以上の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "聖鐘LV9以上の時、さらに敵単体の被ダメージを20%増加(20CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "30",
+        "formula": "",
+        "type": "EX消費量減少",
+        "value": {
+          "amount": 30
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV12以上の時",
+            "label": "発動条件"
+          },
+          {
+            "type": "expire",
+            "text": "次ターン以降EXスキル1回発動まで",
+            "label": "回数"
+          }
+        ],
+        "raw": "聖鐘LV12以上の時、自身のEX消費量30減少(次ターン以降EXスキル1回発動まで)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "2800%",
+        "formula": "",
+        "type": "ダメージを強化",
+        "value": {
+          "rate": 2800
+        },
+        "effect_class": "buff",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "聖鐘LV15の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "聖鐘LV15の時、敵単体へのダメージを2800%に強化",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
     "unit_id": 1004003,
     "game_unit_id": 1004003,
     "unit_illust_id": 1004003,
@@ -55206,6 +55986,287 @@
     ]
   },
   {
+    "unit_id": 1081002,
+    "game_unit_id": 1081002,
+    "unit_illust_id": 1081002,
+    "is_awake_unit": 0,
+    "skill_id": 10810021,
+    "skill_type": "EX1",
+    "name": "ローペルス・ラ・ピエール",
+    "icon_id": 100,
+    "cost_ex_gauge": 100,
+    "skill_detail": "敵単体に600％のダメージ/自身に庇護状態を付与（30CT）【バフ解除無効】/カウンター[節制]：自身の右1レーンにいる神族または水属性の味方のEX消費量を50％減少（EXスキル1回発動まで）を付与（1回発動まで）【バフ解除無効】（カウンター効果は重複しない）/味方のスタンゲージを5回復\n※庇護状態：範囲効果も含む敵からのダメージやスキル効果を自身に引き付ける（ランブル敗北ダメージ、反射ダメージは除く）\n※カウンター：自身が敵からの攻撃を受けた際に記載の効果を発動する",
+    "effects": [
+      {
+        "display_value": "600%",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 600,
+          "hit": 1
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に600%のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "",
+        "formula": "範囲効果も含む挑発",
+        "type": "庇護",
+        "value": {},
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [
+          {
+            "type": "property",
+            "text": "バフ解除無効",
+            "label": "特性"
+          }
+        ],
+        "raw": "自身に庇護状態を付与(30CT)【バフ解除無効】",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "",
+        "formula": "",
+        "type": "カウンター[節制]",
+        "value": {},
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身が被弾時に発動する",
+            "label": "発動条件"
+          },
+          {
+            "type": "expire",
+            "text": "1回発動まで",
+            "label": "回数"
+          },
+          {
+            "type": "property",
+            "text": "バフ解除無効",
+            "label": "特性"
+          }
+        ],
+        "raw": "カウンター[節制]：自身の右1レーンにいる神族または水属性の味方のEX消費量を50%減少(EXスキル1回発動まで)を付与(1回発動まで)【バフ解除無効】(カウンター効果は重複しない)",
+        "children": [
+          {
+            "type": "EX消費量減少",
+            "display_value": "50%",
+            "value": {
+              "amount": 50
+            },
+            "target": "自身の右1レーンにいる神族または水属性の味方",
+            "duration": null,
+            "notes": [
+              {
+                "type": "expire",
+                "text": "EXスキル1回発動まで",
+                "label": "回数"
+              }
+            ],
+            "formula": "",
+            "effect_class": "buff"
+          }
+        ],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "5",
+        "formula": "",
+        "type": "スタンゲージ回復",
+        "value": {
+          "amount": 5
+        },
+        "effect_class": "buff",
+        "target": "味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "味方のスタンゲージを5回復",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1081002,
+    "game_unit_id": 1081002,
+    "unit_illust_id": 1081002,
+    "is_awake_unit": 0,
+    "skill_id": 10810022,
+    "skill_type": "EX2",
+    "name": "フォシューズ・フリュイド",
+    "icon_id": 304,
+    "cost_ex_gauge": 200,
+    "skill_detail": "自身の被ダメージを神族または水属性の味方の数×5％軽減（50CT）【バフ解除無効】/神族または水属性の味方のATKを味方のスタンゲージ数×30％アップ（30CT）/ノーツを5～5前方に移動 ※2つの条件を満たした場合でも効果は重複しない",
+    "effects": [
+      {
+        "display_value": "5%～25%",
+        "formula": "神族または水属性の味方の数×5%",
+        "type": "被ダメージ軽減",
+        "value": {
+          "rate": 5
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "ally",
+            "branches": [
+              {
+                "side": "ally",
+                "scope": "all",
+                "camp": 2
+              },
+              {
+                "side": "ally",
+                "scope": "all",
+                "attr": 2
+              }
+            ]
+          }
+        ],
+        "duration": {
+          "ct": 50
+        },
+        "notes": [
+          {
+            "type": "property",
+            "text": "バフ解除無効",
+            "label": "特性"
+          }
+        ],
+        "raw": "自身の被ダメージを神族または水属性の味方の数×5%軽減(50CT)【バフ解除無効】",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "30%～150%",
+        "formula": "味方のスタンゲージ数×30%",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 30
+        },
+        "effect_class": "buff",
+        "target": "神族または水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "stun_gauge",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "神族または水属性の味方のATKを味方のスタンゲージ数×30%アップ(30CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "5",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 5,
+          "max": 5
+        },
+        "effect_class": "note",
+        "target": "神族または水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "camp": 2
+          },
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [
+          {
+            "type": "property",
+            "text": "2つの条件を満たした場合でも効果は重複しない",
+            "label": "特性"
+          }
+        ],
+        "raw": "ノーツを5～5前方に移動 ※2つの条件を満たした場合でも効果は重複しない",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      }
+    ]
+  },
+  {
     "unit_id": 1082001,
     "game_unit_id": 1082001,
     "unit_illust_id": 1082001,
@@ -72689,6 +73750,513 @@
           }
         ],
         "raw": "人間または水属性の味方を5体以上編成している時、自身のEX消費量を50減少(次ターン以降EXスキル1回発動まで)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1120002,
+    "game_unit_id": 1120002,
+    "unit_illust_id": 1120002,
+    "is_awake_unit": 0,
+    "skill_id": 11200021,
+    "skill_type": "EX1",
+    "name": "オーバーフルミネーション",
+    "icon_id": 101,
+    "cost_ex_gauge": 100,
+    "skill_detail": "敵単体に70％×8回のダメージ/自身のEX上昇を60アップ（25CT）/水属性の味方のATKを50％+自身の基礎ATK200ごと×9.5％アップ（30CT）（最大200％）/ラッシュ30以上の時、自身の左右1レーンの味方の行動CT10％短縮（10CT）",
+    "effects": [
+      {
+        "display_value": "70%×8回",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 70,
+          "hit": 8
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に70%×8回のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "60",
+        "formula": "",
+        "type": "EX上昇アップ",
+        "value": {
+          "amount": 60
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [],
+        "raw": "自身のEX上昇を60アップ(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "50%～200%",
+        "formula": "50%+自身の基礎ATK200ごと×9.5% (合計最大200% ※基礎ATK3200以上)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 9.5
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "self_atk",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "水属性の味方のATKを50%+自身の基礎ATK200ごと×9.5%アップ(30CT)(最大200%)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "10%",
+        "formula": "",
+        "type": "行動CT短縮",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "自身の左右1レーンの味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "multi",
+            "lane": "both",
+            "lane_count": 1,
+            "specials": []
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 10
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "ラッシュ30以上の時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "ラッシュ30以上の時、自身の左右1レーンの味方の行動CT10%短縮(10CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1120002,
+    "game_unit_id": 1120002,
+    "unit_illust_id": 1120002,
+    "is_awake_unit": 0,
+    "skill_id": 11200022,
+    "skill_type": "EX2",
+    "name": "エクスプロードランチャー",
+    "icon_id": 357,
+    "cost_ex_gauge": 200,
+    "skill_detail": "水属性の味方のATKを100％+自身の基礎ATK200ごと×13％アップ（30CT）（最大300％）/クリティカル時のダメージ倍率を60％加算（25CT）/ノーツを7～7前方に移動/自身を含む2体以上ユニゾン時、ユニゾン参加者に含まれる種族に応じて、以下の効果を適用する\n・神族：さらに水属性の味方のクリティカル時のダメージ倍率を10％加算（25CT）\n・魔族：さらに水属性の味方のクリティカル時のダメージ倍率を10％加算（25CT）",
+    "effects": [
+      {
+        "display_value": "100%～300%",
+        "formula": "100%+自身の基礎ATK200ごと×13% (合計最大300% ※基礎ATK3200以上)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 13
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "self_atk",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "水属性の味方のATKを100%+自身の基礎ATK200ごと×13%アップ(30CT)(最大300%)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "60%",
+        "formula": "",
+        "type": "クリティカルダメージアップ",
+        "value": {
+          "rate": 60
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [],
+        "raw": "クリティカル時のダメージ倍率を60%加算(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "7",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 7,
+          "max": 7
+        },
+        "effect_class": "note",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "ノーツを7～7前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "10%",
+        "formula": "",
+        "type": "クリティカルダメージアップ",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む2体以上ユニゾン時、ユニゾン参加者に神族が含まれる場合",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "自身を含む2体以上ユニゾン時、ユニゾン参加者に神族が含まれる場合、さらに水属性の味方のクリティカル時のダメージ倍率を10%加算(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "10%",
+        "formula": "",
+        "type": "クリティカルダメージアップ",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む2体以上ユニゾン時、ユニゾン参加者に魔族が含まれる場合",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "自身を含む2体以上ユニゾン時、ユニゾン参加者に魔族が含まれる場合、さらに水属性の味方のクリティカル時のダメージ倍率を10%加算(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      }
+    ]
+  },
+  {
+    "unit_id": 1120002,
+    "game_unit_id": 1120002,
+    "unit_illust_id": 1120002,
+    "is_awake_unit": 0,
+    "skill_id": "11200022_plus",
+    "skill_type": "EX2+",
+    "name": "サンライズカノン",
+    "icon_id": 357,
+    "cost_ex_gauge": 200,
+    "skill_detail": "敵単体に500％×4回のダメージ/水属性の味方のATKを200％+自身の基礎ATK200ごと×13％アップ（30CT）（最大400％）/クリティカル時のダメージ倍率を60％加算（25CT）/ノーツを7～7前方に移動/自身を含む3体以上ユニゾン時、自身に相手スタン時のダメージ倍率を50％加算（1CT）/自身を含む2体以上ユニゾン時、ユニゾン参加者に含まれる種族に応じて、以下の効果を適用する\n・神族：さらに水属性の味方のクリティカル時のダメージ倍率を10％加算（25CT）\n・魔族：さらに水属性の味方のクリティカル時のダメージ倍率を10％加算（25CT）",
+    "effects": [
+      {
+        "display_value": "500%×4回",
+        "formula": "",
+        "type": "ダメージ",
+        "value": {
+          "rate": 500,
+          "hit": 4
+        },
+        "effect_class": "main",
+        "target": "敵単体",
+        "target_branches": [
+          {
+            "side": "enemy",
+            "scope": "single"
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "敵単体に500%×4回のダメージ",
+        "children": [],
+        "tags": [
+          "単体攻撃"
+        ],
+        "inherited_target": false
+      },
+      {
+        "display_value": "200%～400%",
+        "formula": "200%+自身の基礎ATK200ごと×13% (合計最大400% ※基礎ATK3200以上)",
+        "type": "ATKアップ",
+        "value": {
+          "rate": 13
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [
+          {
+            "src": "self_atk",
+            "branches": []
+          }
+        ],
+        "duration": {
+          "ct": 30
+        },
+        "notes": [],
+        "raw": "水属性の味方のATKを200%+自身の基礎ATK200ごと×13%アップ(30CT)(最大400%)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "60%",
+        "formula": "",
+        "type": "クリティカルダメージアップ",
+        "value": {
+          "rate": 60
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [],
+        "raw": "クリティカル時のダメージ倍率を60%加算(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "7",
+        "formula": "",
+        "type": "ノーツ移動",
+        "value": {
+          "min": 7,
+          "max": 7
+        },
+        "effect_class": "note",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": null,
+        "notes": [],
+        "raw": "ノーツを7～7前方に移動",
+        "children": [],
+        "tags": [],
+        "inherited_target": true
+      },
+      {
+        "display_value": "50%",
+        "formula": "",
+        "type": "相手スタン時ダメージ倍率アップ",
+        "value": {
+          "rate": 50
+        },
+        "effect_class": "buff",
+        "target": "自身",
+        "target_branches": [
+          {
+            "side": "self",
+            "scope": "self"
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 1
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む3体以上ユニゾン時",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "自身を含む3体以上ユニゾン時、自身に相手スタン時のダメージ倍率を50%加算(1CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "10%",
+        "formula": "",
+        "type": "クリティカルダメージアップ",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む2体以上ユニゾン時、ユニゾン参加者に神族が含まれる場合",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "自身を含む2体以上ユニゾン時、ユニゾン参加者に神族が含まれる場合、さらに水属性の味方のクリティカル時のダメージ倍率を10%加算(25CT)",
+        "children": [],
+        "tags": [],
+        "inherited_target": false
+      },
+      {
+        "display_value": "10%",
+        "formula": "",
+        "type": "クリティカルダメージアップ",
+        "value": {
+          "rate": 10
+        },
+        "effect_class": "buff",
+        "target": "水属性の味方",
+        "target_branches": [
+          {
+            "side": "ally",
+            "scope": "all",
+            "attr": 2
+          }
+        ],
+        "scale_refs": [],
+        "duration": {
+          "ct": 25
+        },
+        "notes": [
+          {
+            "type": "condition",
+            "text": "自身を含む2体以上ユニゾン時、ユニゾン参加者に魔族が含まれる場合",
+            "label": "発動条件"
+          }
+        ],
+        "raw": "自身を含む2体以上ユニゾン時、ユニゾン参加者に魔族が含まれる場合、さらに水属性の味方のクリティカル時のダメージ倍率を10%加算(25CT)",
         "children": [],
         "tags": [],
         "inherited_target": false

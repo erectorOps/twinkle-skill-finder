@@ -588,6 +588,54 @@
     }
   },
   {
+    "unit_id": 1003006,
+    "game_unit_id": 1003006,
+    "unit_illust_id": 1003006,
+    "is_awake_unit": 0,
+    "character_name": "ヴィーナス",
+    "character_name_kana": "ウィーナス",
+    "unit_name": "祝祭のフィクサー",
+    "rarity": 3,
+    "attr_type": {
+      "id": "3",
+      "label": "雷",
+      "icon": "attribute_03.png"
+    },
+    "role": {
+      "id": "1",
+      "label": "アタック",
+      "icon": "type_1.png"
+    },
+    "camps": [
+      {
+        "id": 2,
+        "label": "神族",
+        "icon": "race_4.png"
+      }
+    ],
+    "affiliations": [
+      {
+        "id": 2,
+        "label": "新星学園",
+        "icon": "affiliation_01.png"
+      }
+    ],
+    "sp_equip_types": [
+      {
+        "id": "1",
+        "label": "魔法",
+        "icon": "icon_equipment_01_01.png"
+      }
+    ],
+    "specific_gauge_data": {
+      "specific_name": "祝祭状態",
+      "specific_detail": "◆通常状態\n通常状態中、自身をユニゾンに含んだ状態でユニゾンアタックをすると祝祭ゲージが「1」溜まる。\n祝祭ゲージが「3」溜まると「祝祭状態」に移行する。\n\n◆祝祭状態\n祝祭状態に移行直後、自身以外の味方が存在するレーンのタイムライン上3の位置にプレゼントを設置（30CT）\n祝祭状態中、「EXスキル2」が「EXスキル2＋」に変化する。\nEXスキル2＋を使用すると祝祭状態が解除され、「通常状態」に戻る。\n\n※プレゼント：\nプレゼントとノーツが接触すると、聖鐘LVが1上昇（最大15）し、対象のタイプに応じて以下の効果を発動する。\n・アタックタイプ、スピードタイプ：対象の味方のATK100％アップ（20CT）\n・サポートタイプ：味方のEXゲージ10増加\n・ディフェンスタイプ、ヒールタイプ：対象の行動CT10％短縮（対象の行動終了後、ACTバーからノーツが戻る際に1回まで）\n※プレゼントの効果発動条件はノーツ移動・ノックバック・強制移動による通過を含む（ワープは対象外）\n※プレゼントの設置は重複せず、上書きされる",
+      "icon_id": 66,
+      "is_unlock": 1,
+      "is_strengthen": 0
+    }
+  },
+  {
     "unit_id": 1004003,
     "game_unit_id": 1004003,
     "unit_illust_id": 1004003,
@@ -9030,6 +9078,48 @@
     "specific_gauge_data": []
   },
   {
+    "unit_id": 1081002,
+    "game_unit_id": 1081002,
+    "unit_illust_id": 1081002,
+    "is_awake_unit": 0,
+    "character_name": "グロリア",
+    "character_name_kana": "クロリア",
+    "unit_name": "大胆な晴れ着姿？",
+    "rarity": 3,
+    "attr_type": {
+      "id": "2",
+      "label": "水",
+      "icon": "attribute_02.png"
+    },
+    "role": {
+      "id": "3",
+      "label": "ディフェンス",
+      "icon": "type_3.png"
+    },
+    "camps": [
+      {
+        "id": 2,
+        "label": "神族",
+        "icon": "race_4.png"
+      }
+    ],
+    "affiliations": [
+      {
+        "id": 1,
+        "label": "流星学園",
+        "icon": "affiliation_02.png"
+      }
+    ],
+    "sp_equip_types": [
+      {
+        "id": "2",
+        "label": "斬撃",
+        "icon": "icon_equipment_01_02.png"
+      }
+    ],
+    "specific_gauge_data": []
+  },
+  {
     "unit_id": 1082001,
     "game_unit_id": 1082001,
     "unit_illust_id": 1082001,
@@ -11652,6 +11742,54 @@
       }
     ],
     "specific_gauge_data": []
+  },
+  {
+    "unit_id": 1120002,
+    "game_unit_id": 1120002,
+    "unit_illust_id": 1120002,
+    "is_awake_unit": 0,
+    "character_name": "シノ",
+    "character_name_kana": "シノ",
+    "unit_name": "楚々として艶やか",
+    "rarity": 3,
+    "attr_type": {
+      "id": "2",
+      "label": "水",
+      "icon": "attribute_02.png"
+    },
+    "role": {
+      "id": "2",
+      "label": "スピード",
+      "icon": "type_2.png"
+    },
+    "camps": [
+      {
+        "id": 1,
+        "label": "人間",
+        "icon": "race_1.png"
+      }
+    ],
+    "affiliations": [
+      {
+        "id": 2,
+        "label": "新星学園",
+        "icon": "affiliation_01.png"
+      }
+    ],
+    "sp_equip_types": [
+      {
+        "id": "3",
+        "label": "打撃",
+        "icon": "icon_equipment_01_03.png"
+      }
+    ],
+    "specific_gauge_data": {
+      "specific_name": "祝砲状態",
+      "specific_detail": "◆通常状態\n通常状態中、水属性の味方がEXスキル1、または、EXスキル1+を使用すると祝砲ゲージが「1」、EXスキル2、または、EXスキル2+を使用すると祝砲ゲージが「2」溜まる。\n祝砲ゲージが「10」溜まると「祝砲状態」に移行する。\n\n◆祝砲状態\n祝砲状態中、味方のEXゲージに星力共鳴[水]を付与（3回発動まで）\n※1バトル中、2回まで\n\n祝砲状態中、「EXスキル2」が「EXスキル2+」に変化する。\nEXスキル2+を使用すると祝砲状態が解除され、「通常状態」に戻る。\n\n※星力共鳴[水]：メイン属性が水属性の味方がEXスキル使用後、味方のEXゲージをEX消費量の7％増加",
+      "icon_id": 67,
+      "is_unlock": 1,
+      "is_strengthen": 0
+    }
   },
   {
     "unit_id": 1121001,
