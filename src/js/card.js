@@ -152,6 +152,12 @@ export function renderCard(skill, chara, accessories) {
     class="skill-card ${skillTypeCss}"
     data-skill-id="${escapeHtml(skill.skill_id)}"
 >
+    <button
+        class="skill-card-action"
+        type="button"
+        aria-label="${escapeHtml(`[${chara.unit_name}] ${chara.character_name}、${skill.skill_type} ${skill.name}`)}"
+        hidden
+    ></button>
     <div class="skill-header">
         <img class="skill-bg" src="${bgImage}" alt="" decoding="async">
 

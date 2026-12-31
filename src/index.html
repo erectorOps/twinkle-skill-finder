@@ -68,6 +68,7 @@
                     class="toolbar-button"
                     type="button"
                     data-act="toggle-self"
+                    aria-pressed="false"
                 >
                     <i class="bi bi-ui-checks-grid" aria-hidden="true"></i>
                     比較
@@ -88,7 +89,7 @@
                     class="view-mode-toggle"
                     type="button"
                     aria-pressed="false"
-                    aria-label="表示切替"
+                    aria-label="アイコン表示"
                 >
                     <span class="view-mode-option detail active">
                         <i class="bi bi-list-ul" aria-hidden="true"></i>
@@ -103,6 +104,7 @@
                         id="sort-menu-button"
                         class="toolbar-button"
                         type="button"
+                        aria-label="並べ替え"
                         aria-expanded="false"
                         aria-controls="sort-options"
                     >
@@ -247,7 +249,7 @@
         class="detail-panel"
         role="dialog"
         aria-modal="true"
-        aria-label="スキル詳細"
+        aria-labelledby="detail-title"
     >
         <div class="detail-header">
             <div id="detail-title">詳細</div>

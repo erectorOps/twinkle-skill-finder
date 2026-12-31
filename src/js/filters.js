@@ -23,8 +23,7 @@ const optionMap = (items, getItems) => {
 
 const ICON_ONLY = new Set(["attr", "role"]); // アイコンのみ表示するタグ
 const optInner = (catKey, o) => {
-    // class="filter-icon"
-    const img = o.icon ? `<img src="img/${escapeHtml(o.icon)}" alt="${escapeHtml(o.label)}">` : "";
+    const img = o.icon ? `<img src="img/${escapeHtml(o.icon)}" alt="">` : "";
     return ICON_ONLY.has(catKey) ? img : img + escapeHtml(o.label);
 };
 
@@ -89,7 +88,7 @@ function  renderFacet(title, group, options, icon) {
 export function renderFilterButtons(characters) {
     const rarityOptions = [1, 2, 3].map(value => ({
         id: String(value),
-        label: `★${value}`,
+        label: `星${value}`,
         rarity: value
     }));
 

@@ -2537,6 +2537,23 @@ body.icon-view .detail-card-host {
    SKILL CARD
 ================================================== */
 
+.skill-card-action {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -3px;
+  }
+}
+
 .skill-card {
   position: relative;
 
@@ -3357,12 +3374,14 @@ body.icon-view .detail-card-host {
     cursor: pointer;
 
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
 
-    transition: opacity .2s;
+    transition: opacity .2s, visibility .2s;
 
     &.is-visible {
       opacity: 1;
+      visibility: visible;
       pointer-events: auto;
     }
 

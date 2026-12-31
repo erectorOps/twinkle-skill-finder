@@ -65,6 +65,8 @@ async function init() {
         document.getElementById('detail-sheet');
     const detailTitle =
         document.getElementById('detail-title');
+    const detailCloseButton =
+        detailSheet.querySelector('button[data-close-detail]');
     const detailCardHost =
         document.getElementById('detail-card-host');
     const sheetGrip =
@@ -146,6 +148,7 @@ async function init() {
     let iconViewMode = false;
     let comfortableUi = localStorage.getItem(UI_SIZE_KEY) === 'comfortable';
     let compareMode = false;
+    let detailTrigger = null;
     let scheduledRenderFrame = 0;
     let scheduledRenderTimer = 0;
     let effectFilterMode = 'cat';
@@ -419,18 +422,51 @@ async function init() {
     };
 
     const toggleCompareSelection = (card) => {
-        if (!card.dataset.skillId) return;
-        card.classList.toggle('compare-selected');
+        const selected = card.classList.toggle('compare-selected');
+        card.querySelector('.skill-card-action').setAttribute('aria-pressed', String(selected));
         updateCompareSelection();
     };
 
+    const setCardAction = (card, mode, compact) => {
+        const button = card.querySelector('.skill-card-action');
+        const header = card.querySelector('.skill-header');
+        button.hidden = !mode;
+        if (compact) {
+            header.setAttribute('aria-hidden', 'true');
+        } else {
+            header.removeAttribute('aria-hidden');
+        }
+
+        if (mode === 'compare') {
+            button.setAttribute('aria-pressed', String(card.classList.contains('compare-selected')));
+        } else {
+            button.removeAttribute('aria-pressed');
+        }
+        if (mode === 'detail') {
+            button.setAttribute('aria-haspopup', 'dialog');
+        } else {
+            button.removeAttribute('aria-haspopup');
+        }
+    };
+
+    const updateListCardAction = (card) => {
+        const mode = compareMode ? 'compare' : iconViewMode ? 'detail' : null;
+        setCardAction(card, mode, iconViewMode);
+    };
+
     const updateModeViews = () => {
+        const viewChanged = document.body.classList.contains('icon-view') !== iconViewMode
+            || document.body.classList.contains('compare-mode') !== compareMode;
         document.body.classList.toggle('icon-view', iconViewMode);
         document.body.classList.toggle('hide-raw', !rawViewMode);
         document.body.classList.toggle('compare-mode', compareMode);
-        rawViewToggle.setAttribute('aria-pressed', rawViewMode ? 'true' : 'false');
-        viewModeToggle.setAttribute('aria-pressed', iconViewMode ? 'true' : 'false');
+        if (viewChanged) {
+            for (const card of listElement.children) updateListCardAction(card);
+        }
+        rawViewToggle.setAttribute('aria-pressed', String(rawViewMode));
+        viewModeToggle.setAttribute('aria-pressed', String(iconViewMode));
         compareModeToggle.classList.toggle('active', compareMode);
+        compareModeToggle.setAttribute('aria-pressed', String(compareMode));
         if (!compareMode) {
             closeCompareBar();
         } else {
@@ -513,7 +549,8 @@ async function init() {
         const badge = document.createElement('div');
         badge.className = 'compare-badge';
         badge.setAttribute('data-compare-badge', '');
-        badge.innerHTML = '✓';
+        badge.setAttribute('aria-hidden', 'true');
+        badge.textContent = '✓';
         card.appendChild(badge);
     };
 
@@ -532,6 +569,7 @@ async function init() {
             const cardEl = getOrCreateCardElement(item.skill_id, item.unit_id);
             if (!cardEl) continue;
             applyEffectHighlight(cardEl, item);
+            updateListCardAction(cardEl);
             if (compareMode && !cardEl.querySelector('[data-compare-badge]')) {
                 addCompareBadge(cardEl);
             }
@@ -933,6 +971,7 @@ async function init() {
             clone.removeAttribute('id');
             clone.hidden = false;
             clone.querySelector('[data-compare-badge]')?.remove();
+            setCardAction(clone, 'detail', true);
             th.prepend(clone);
         });
     };
@@ -947,8 +986,8 @@ async function init() {
         document.body.classList.remove('sheet-open');
     };
 
-    const openDetailSheet = (skillId, { singleOnly = false } = {}) => {
-        const item = itemMap.get(skillId);
+    const openDetailSheet = (sourceCard, { singleOnly = false } = {}) => {
+        const item = itemMap.get(sourceCard.dataset.skillId);
         if (!item) return;
 
         const showsCharacterSkills =
@@ -973,14 +1012,17 @@ async function init() {
             clone.removeAttribute('id');
             clone.hidden = false;
             clone.classList.add('skill-modal-card');
+            setCardAction(clone, null, false);
             clone.querySelectorAll('[data-compare-badge]')
                 .forEach(element => element.remove());
             detailCardHost.appendChild(clone);
         }
 
         detailSheet.querySelector('.detail-panel').dataset.cardCount = detailItems.length;
+        detailTrigger = sourceCard.querySelector('.skill-card-action');
         detailSheet.hidden = false;
         document.body.classList.add('sheet-open');
+        detailCloseButton.focus();
     };
 
     const closeDetailSheet = () => {
@@ -991,6 +1033,8 @@ async function init() {
         if (compareSheet.hidden) {
             document.body.classList.remove('sheet-open');
         }
+        detailTrigger?.focus();
+        detailTrigger = null;
     };
 
     // ── イベントリスナー ─────────────────────────────
@@ -1163,25 +1207,23 @@ async function init() {
         element.addEventListener('click', closeDetailSheet);
     });
 
+    detailSheet.addEventListener('keydown', event => {
+        if (event.key === 'Escape') closeDetailSheet();
+    });
+
     compareTableHost.addEventListener('click', event => {
-        const card = event.target.closest('.skill-card[data-skill-id]');
-        if (!card) return;
-        openDetailSheet(card.dataset.skillId, { singleOnly: true });
+        const action = event.target.closest('.skill-card-action');
+        if (action) openDetailSheet(action.closest('.skill-card'), { singleOnly: true });
     });
 
     listElement.addEventListener('click', event => {
-        const card = event.target.closest('[data-skill-id]');
-        if (!card) return;
-
-        // compare mode 中はカード全体で選択トグル
+        const action = event.target.closest('.skill-card-action');
+        if (!action) return;
+        const card = action.closest('.skill-card');
         if (compareMode) {
             toggleCompareSelection(card);
-            return;
-        }
-
-        // 通常時の挙動（既存ロジックを維持）
-        if (iconViewMode) {
-            openDetailSheet(card.dataset.skillId);
+        } else {
+            openDetailSheet(card);
         }
     });
 

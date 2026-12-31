@@ -428,14 +428,17 @@ export function createDetailFilter(container, { conditions: initial = [], onChan
             const catDef = cats.find(c => c.id === currentCat);
             if (catDef && catDef.taxKey) {
                 // 属性〜所属: 既存の taxonomy から生成
+                const iconOnly = ICON_ONLY.has(catDef.taxKey);
                 valRow = taxonomy[catDef.taxKey].map(o => {
                     const active = String(obj[catDef.taxKey]) === String(o.id);
                     const style = (catDef.taxKey === 'attr' && active && o.color)
                         ? ` style="color:${o.color}"` : '';
+                    const label = iconOnly ? ` aria-label="${escapeHtml(`${catDef.label} ${o.label}`)}"` : '';
                     return `<button type="button"
-                        class="tg ${catDef.taxKey} ${ICON_ONLY.has(catDef.taxKey) ? 'icon-only' : ''} ${active ? 'active' : ''}"
+                        class="tg ${catDef.taxKey} ${iconOnly ? 'icon-only' : ''} ${active ? 'active' : ''}"
                         data-act="tag" data-ref="${refScope}"
                         data-cat="${catDef.taxKey}" data-val="${escapeHtml(String(o.id))}"
+                        aria-pressed="${active}"${label}
                         title="${escapeHtml(o.label)}"${style}>${optInner(catDef.taxKey, o)}</button>`;
                 }).join('');
             } else if (currentCat === 'special') {
@@ -552,8 +555,8 @@ export function createDetailFilter(container, { conditions: initial = [], onChan
                 <div class="cond-summary" data-act="expand" data-cid="${cond.id}">
                     <span class="cond-echo"><span class="cond-effect-tag ${etDef ? escapeHtml(etDef.klass || '') : ''}">${etDef ? escapeHtml(etDef.short) : '効果未指定'}</span>${echoHTML(cond)}</span>
                     <span class="cond-actions">
-                        <button type="button" class="icon-btn" data-act="expand" data-cid="${cond.id}" title="編集"><i class="bi bi-pencil"></i></button>
-                        <button type="button" class="icon-btn del" data-act="delete" data-cid="${cond.id}" title="削除"><i class="bi bi-trash3"></i></button>
+                        <button type="button" class="icon-btn" data-act="expand" data-cid="${cond.id}" aria-label="条件${i + 1}を編集" aria-expanded="${expanded}" title="編集"><i class="bi bi-pencil" aria-hidden="true"></i></button>
+                        <button type="button" class="icon-btn del" data-act="delete" data-cid="${cond.id}" aria-label="条件${i + 1}を削除" title="削除"><i class="bi bi-trash3" aria-hidden="true"></i></button>
                     </span>
                 </div>
                 ${expanded ? builderHTML(cond) : ''}
